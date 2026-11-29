@@ -306,7 +306,7 @@ def run_pipeline(
                 "signals": [s.to_dict() for s in sigs],
                 "_signal_objs": sigs,
                 "financials": fin_res.to_dict(),
-                "scoring": sc_res.to_dict() if hasattr(sc_res, "to_dict") else score_res.to_dict(),
+                "scoring": score_res.to_dict(),
                 "data_freshness": "sec_edgar_live",
                 "missing_data_warnings": row_warnings,
             })
