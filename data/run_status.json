@@ -1,0 +1,11 @@
+{
+  "status": "partial",
+  "last_update_utc": "2026-11-29T15:12:20Z",
+  "last_successful_update_utc": "2026-11-29T15:12:20Z",
+  "companies_processed": 5,
+  "companies_published": 5,
+  "errors": [],
+  "missing_data": [
+    "Executed in --demo mode; SEC live endpoints were not queried."
+  ]
+}

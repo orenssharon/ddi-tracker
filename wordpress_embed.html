@@ -1,0 +1,389 @@
+<!-- WordPress Custom HTML Block for https://www.smartchoicelinks.com/dilution-danger-index/ -->
+<style>
+    :root {
+      --bg-primary: #060b16;
+      --bg-surface: #0c1426;
+      --bg-card: #101b33;
+      --bg-card-hover: #152342;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(56, 189, 248, 0.35);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-cyan: #38bdf8;
+      --risk-high: #ef4444;
+      --risk-elevated: #f59e0b;
+      --risk-watch: #eab308;
+      --risk-low: #10b981;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .ddi-terminal { background: var(--bg-primary); color: var(--text-primary); font-family: var(--font-sans); line-height: 1.5; padding: 24px 18px 48px; border-radius: 12px; border: 1px solid var(--border-subtle); max-width: 1380px; margin: 0 auto; box-sizing: border-box; }
+    .ddi-terminal * { box-sizing: border-box; }
+    .ddi-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border-subtle); }
+    .ddi-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-cyan); background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .ddi-title { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; }
+    .ddi-subtitle { margin: 2px 0 6px; color: var(--text-secondary); font-size: 14px; font-weight: 500; }
+    .ddi-headline { margin: 0; font-size: 17px; color: #e2e8f0; font-weight: 600; }
+    .ddi-meta-strip { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; font-family: var(--font-mono); color: var(--text-secondary); background: var(--bg-surface); padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border-subtle); }
+    .ddi-meta-strip span strong { color: var(--text-primary); }
+    .ddi-warning-banner { margin-top: 14px; padding: 10px 14px; border-radius: 8px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.45); color: #fde68a; font-size: 13px; display: none; }
+    .ddi-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; margin: 20px 0; }
+    .ddi-kpi-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 14px 16px; }
+    .ddi-kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); margin-bottom: 6px; }
+    .ddi-kpi-value { font-size: 24px; font-weight: 800; font-family: var(--font-mono); }
+    .ddi-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px; }
+    .ddi-tab-btn { background: var(--bg-surface); color: var(--text-secondary); border: 1px solid var(--border-subtle); padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .ddi-tab-btn.active { background: rgba(56, 189, 248, 0.16); color: var(--accent-cyan); border-color: var(--border-strong); }
+    .ddi-controls { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-bottom: 14px; background: var(--bg-surface); padding: 12px; border-radius: 10px; border: 1px solid var(--border-subtle); }
+    .ddi-controls-left, .ddi-controls-right { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ddi-input, .ddi-select, .ddi-btn { background: var(--bg-card); color: var(--text-primary); border: 1px solid var(--border-subtle); border-radius: 7px; padding: 7px 11px; font-size: 13px; }
+    .ddi-btn { cursor: pointer; font-weight: 600; }
+    .ddi-btn:hover { border-color: var(--border-strong); background: var(--bg-card-hover); }
+    .ddi-table-wrap { overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; }
+    table.ddi-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    table.ddi-table th { background: #091020; color: var(--text-secondary); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; padding: 11px 12px; border-bottom: 1px solid var(--border-subtle); cursor: pointer; white-space: nowrap; user-select: none; }
+    table.ddi-table td { padding: 11px 12px; border-bottom: 1px solid rgba(148, 163, 184, 0.09); vertical-align: middle; }
+    table.ddi-table tr.ddi-row:hover { background: var(--bg-card-hover); }
+    .ddi-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; font-family: var(--font-mono); }
+    .pill-High { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.45); }
+    .pill-Elevated { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .pill-Watch { background: rgba(234, 179, 8, 0.16); color: #fef08a; border: 1px solid rgba(234, 179, 8, 0.4); }
+    .pill-Low { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .ddi-detail-row { display: none; background: #080f1e; }
+    .ddi-detail-row.open { display: table-row; }
+    .ddi-detail-box { padding: 14px 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; font-size: 12px; }
+    .ddi-detail-box h4 { margin: 0 0 6px; font-size: 12px; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.05em; }
+    .ddi-pagination { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 12px; color: var(--text-secondary); }
+    .ddi-panel { display: none; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    .ddi-panel.active { display: block; }
+    .ddi-disclaimer { margin-top: 24px; padding: 14px 16px; border-radius: 8px; background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border-subtle); font-size: 12px; color: var(--text-secondary); }
+    a.ddi-link { color: var(--accent-cyan); text-decoration: none; }
+    a.ddi-link:hover { text-decoration: underline; }
+</style>
+<div id="ddi-app" class="ddi-terminal" data-json-url="https://raw.githubusercontent.com/orenssharon/financial-intelligence-dilution-danger-index/main/data/latest.json">
+  <header class="ddi-header">
+    <div>
+      <div class="ddi-badge">SEC EDGAR Equity Dilution Intelligence</div>
+      <h1 class="ddi-title">DILUTION DANGER INDEX</h1>
+      <p class="ddi-subtitle">Daily US Stock Dilution Intelligence</p>
+      <p class="ddi-headline">“See dilution risk signals before they become headlines.”</p>
+    </div>
+    <div class="ddi-meta-strip">
+      <span>LAST UPDATED: <strong id="ddi-last-updated">—</strong></span>
+      <span>DATA AS OF: <strong id="ddi-data-as-of">—</strong></span>
+      <span>SOURCE FILING DATE: <strong id="ddi-source-filing-date">—</strong></span>
+    </div>
+  </header>
+
+  <div id="ddi-stale-banner" class="ddi-warning-banner"></div>
+
+  <section class="ddi-kpis" aria-label="Key Metrics">
+    <div class="ddi-kpi-card"><div class="ddi-kpi-label">Companies Monitored</div><div class="ddi-kpi-value" id="kpi-monitored">—</div></div>
+    <div class="ddi-kpi-card"><div class="ddi-kpi-label">High Risk Companies</div><div class="ddi-kpi-value" id="kpi-high" style="color: #ef4444;">—</div></div>
+    <div class="ddi-kpi-card"><div class="ddi-kpi-label">Elevated Risk Companies</div><div class="ddi-kpi-value" id="kpi-elevated" style="color: #f59e0b;">—</div></div>
+    <div class="ddi-kpi-card"><div class="ddi-kpi-label">New Signals Today</div><div class="ddi-kpi-value" id="kpi-new-signals" style="color: #38bdf8;">—</div></div>
+    <div class="ddi-kpi-card"><div class="ddi-kpi-label">Last Successful Update</div><div class="ddi-kpi-value" id="kpi-last-success" style="font-size: 14px; padding-top: 6px;">—</div></div>
+  </section>
+
+  <nav class="ddi-tabs" aria-label="Views">
+    <button class="ddi-tab-btn active" data-tab="all" type="button">Today’s Highest-Risk Companies</button>
+    <button class="ddi-tab-btn" data-tab="top20" type="button">Today’s Top 20</button>
+    <button class="ddi-tab-btn" data-tab="new-signals" type="button">New Signals Today</button>
+    <button class="ddi-tab-btn" data-tab="watchlist-90d" type="button">90-Day Dilution Watchlist</button>
+    <button class="ddi-tab-btn" data-tab="what-changed" type="button">What Changed Today?</button>
+    <button class="ddi-tab-btn" data-tab="methodology" type="button">Distinctions &amp; Methodology</button>
+  </nav>
+
+  <div id="ddi-what-changed-panel" class="ddi-panel">
+    <h3 style="margin-top:0;">What Changed Since Previous Snapshot</h3>
+    <div id="ddi-what-changed-content">Loading diff...</div>
+  </div>
+
+  <div id="ddi-methodology-panel" class="ddi-panel">
+    <h3 style="margin-top:0;">Stage Distinctions &amp; Heuristic Scoring Notes</h3>
+    <p>Dilution Danger Index separates four distinct lifecycle stages: (1) <strong>Potential dilution signals</strong> (cash runway pressure, share count growth, going-concern notes), (2) <strong>Preparations or registration for a possible offering</strong> (such as an S-3/F-3 shelf registration, which establishes capacity rather than confirming an immediate sale), (3) <strong>Announced offerings</strong>, and (4) <strong>Completed offerings</strong>.</p>
+    <p>Every score is explainable, age-weighted, deduplicated, and capped—never a statistical probability of dilution or investment advice.</p>
+  </div>
+
+  <div id="ddi-table-section">
+    <div class="ddi-controls">
+      <div class="ddi-controls-left">
+        <input id="ddi-search" class="ddi-input" type="search" placeholder="Search ticker or company..." aria-label="Search ticker or company" />
+        <select id="ddi-risk-filter" class="ddi-select" aria-label="Filter by risk category">
+          <option value="ALL">All Risk Categories</option>
+          <option value="High">High (75–100)</option>
+          <option value="Elevated">Elevated (50–74)</option>
+          <option value="Watch">Watch (25–49)</option>
+          <option value="Low">Low (0–24)</option>
+        </select>
+        <select id="ddi-page-size" class="ddi-select" aria-label="Rows per page">
+          <option value="10">10 / page</option>
+          <option value="20" selected>20 / page</option>
+          <option value="50">50 / page</option>
+        </select>
+      </div>
+      <div class="ddi-controls-right">
+        <button id="ddi-export-csv" class="ddi-btn" type="button">Export CSV</button>
+        <button id="ddi-export-json" class="ddi-btn" type="button">Download JSON</button>
+      </div>
+    </div>
+
+    <div class="ddi-table-wrap">
+      <table class="ddi-table" id="ddi-main-table">
+        <thead>
+          <tr>
+            <th data-sort="rank">Rank</th>
+            <th data-sort="ticker">Ticker</th>
+            <th data-sort="company_name">Company Name</th>
+            <th data-sort="current_share_price">Share Price</th>
+            <th data-sort="dilution_risk_score">Risk Score</th>
+            <th data-sort="risk_category">Risk Category</th>
+            <th data-sort="cash_runway_months">Cash Runway</th>
+            <th data-sort="latest_form">Latest SEC Filing</th>
+            <th data-sort="signal_count">New Signals</th>
+            <th data-sort="source_filing_date">Last Filing Date</th>
+            <th>Evidence Links</th>
+          </tr>
+        </thead>
+        <tbody id="ddi-table-body">
+          <tr><td colspan="11" style="padding:20px;text-align:center;">Loading dataset...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ddi-pagination">
+      <span id="ddi-page-info">—</span>
+      <div>
+        <button id="ddi-prev-page" class="ddi-btn" type="button">Prev</button>
+        <button id="ddi-next-page" class="ddi-btn" type="button">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <section style="margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.16);">
+    <h2 style="font-size:18px;margin:0 0 10px;">Frequently Asked Questions — Stock Dilution &amp; SEC Filings</h2>
+    <details style="margin-bottom:8px;background:#0c1426;padding:10px 14px;border-radius:8px;border:1px solid rgba(148,163,184,0.16);">
+      <summary style="cursor:pointer;font-weight:600;">Does an S-3 shelf registration mean a company is immediately selling shares?</summary>
+      <p style="margin:8px 0 0;color:#94a3b8;font-size:13px;">No. An S-3 or F-3 shelf registration establishes capacity to issue securities over time. Dilution Danger Index classifies shelf registrations separately from announced or completed offerings such as 424B5 prospectus supplements or executed Securities Purchase Agreements.</p>
+    </details>
+    <details style="margin-bottom:8px;background:#0c1426;padding:10px 14px;border-radius:8px;border:1px solid rgba(148,163,184,0.16);">
+      <summary style="cursor:pointer;font-weight:600;">How is Cash Runway estimated?</summary>
+      <p style="margin:8px 0 0;color:#94a3b8;font-size:13px;">Cash Runway divides reported Cash &amp; Cash Equivalents by average monthly operating cash burn (|Quarterly Operating Cash Flow| / 3). If operating cash flow is positive, zero, or unavailable in XBRL tags, DDI displays N/A rather than fabricating an estimate.</p>
+    </details>
+    <details style="background:#0c1426;padding:10px 14px;border-radius:8px;border:1px solid rgba(148,163,184,0.16);">
+      <summary style="cursor:pointer;font-weight:600;">Is the Dilution Risk Score a probability of dilution?</summary>
+      <p style="margin:8px 0 0;color:#94a3b8;font-size:13px;">No. The 0–100 score is a transparent, recency-weighted heuristic prioritization index designed to highlight filings and balance-sheet stress for further human verification.</p>
+    </details>
+  </section>
+
+  <footer class="ddi-disclaimer" id="ddi-disclaimer">
+    Dilution Danger Index provides informational research based on public filings and financial data. Risk scores are heuristic screening indicators, not probabilities of future dilution or investment recommendations. Users should independently verify source documents and consult qualified professionals before making investment decisions.
+  </footer>
+</div>
+<script>
+(function () {
+  const app = document.getElementById("ddi-app");
+  const jsonUrl = app.getAttribute("data-json-url") || "data/latest.json";
+  let rawPayload = null;
+  let allCompanies = [];
+  let activeTab = "all";
+  let sortKey = "rank";
+  let sortAsc = true;
+  let currentPage = 1;
+
+  function escapeHtml(str) {
+    return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function getFilteredCompanies() {
+    const q = (document.getElementById("ddi-search").value || "").trim().toLowerCase();
+    const riskCat = document.getElementById("ddi-risk-filter").value;
+    let list = allCompanies.slice();
+
+    if (activeTab === "top20") list = list.slice(0, 20);
+    else if (activeTab === "new-signals") list = list.filter(c => (c.signals || []).some(s => s.is_actionable_signal));
+    else if (activeTab === "watchlist-90d") list = list.filter(c => c.dilution_risk_score >= 25 || (c.cash_runway_months !== null && c.cash_runway_months !== undefined && c.cash_runway_months < 12));
+
+    if (riskCat !== "ALL") list = list.filter(c => c.risk_category === riskCat);
+    if (q) list = list.filter(c => (c.ticker || "").toLowerCase().includes(q) || (c.company_name || "").toLowerCase().includes(q));
+
+    list.sort((a, b) => {
+      let va, vb;
+      if (sortKey === "latest_form") {
+        va = (a.latest_sec_filing && a.latest_sec_filing.form) || "";
+        vb = (b.latest_sec_filing && b.latest_sec_filing.form) || "";
+      } else if (sortKey === "signal_count") {
+        va = (a.signals || []).filter(s => s.is_actionable_signal).length;
+        vb = (b.signals || []).filter(s => s.is_actionable_signal).length;
+      } else {
+        va = a[sortKey];
+        vb = b[sortKey];
+      }
+      if (va === null || va === undefined) va = sortAsc ? Infinity : -Infinity;
+      if (vb === null || vb === undefined) vb = sortAsc ? Infinity : -Infinity;
+      if (typeof va === "number" && typeof vb === "number") return sortAsc ? va - vb : vb - va;
+      return sortAsc ? String(va).localeCompare(String(vb)) : String(vb).localeCompare(String(va));
+    });
+    return list;
+  }
+
+  function renderTable() {
+    const tbody = document.getElementById("ddi-table-body");
+    const pageSize = parseInt(document.getElementById("ddi-page-size").value, 10) || 20;
+    const filtered = getFilteredCompanies();
+    const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    if (currentPage > totalPages) currentPage = totalPages;
+
+    const startIdx = (currentPage - 1) * pageSize;
+    const slice = filtered.slice(startIdx, startIdx + pageSize);
+
+    if (!slice.length) {
+      tbody.innerHTML = '<tr><td colspan="11" style="padding:20px;text-align:center;color:#94a3b8;">No matching companies found.</td></tr>';
+      document.getElementById("ddi-page-info").textContent = "0 results";
+      return;
+    }
+
+    let html = "";
+    slice.forEach((c, i) => {
+      const priceText = (c.current_share_price === null || c.current_share_price === undefined) ? '<span style="color:#64748b;">N/A</span>' : `$${Number(c.current_share_price).toFixed(2)}`;
+      const runwayText = (c.cash_runway_months === null || c.cash_runway_months === undefined) ? '<span style="color:#64748b;">N/A</span>' : `${Number(c.cash_runway_months).toFixed(1)} mo`;
+      const formText = (c.latest_sec_filing && c.latest_sec_filing.form) || "—";
+      const sigCount = (c.signals || []).filter(s => s.is_actionable_signal).length;
+      const linksHtml = (c.evidence_links || []).map((u, idx) => `<a class="ddi-link" href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer">SEC #${idx + 1}</a>`).join(" ") || "—";
+      const contribsHtml = ((c.scoring && c.scoring.contributions) || []).map(ct => `<li><strong>${escapeHtml(ct.label)}</strong>: +${Number(ct.weighted_points).toFixed(1)} pts — ${escapeHtml(ct.explanation)}</li>`).join("") || "<li>No positive score points triggered.</li>";
+      const warnHtml = (c.missing_data_warnings || []).map(w => `<li>${escapeHtml(w)}</li>`).join("") || "<li>None</li>";
+
+      html += `
+        <tr class="ddi-row">
+          <td>${escapeHtml(c.rank)}</td>
+          <td><strong>${escapeHtml(c.ticker)}</strong></td>
+          <td>${escapeHtml(c.company_name)}</td>
+          <td>${priceText}</td>
+          <td><strong>${escapeHtml(c.dilution_risk_score)}</strong> / 100</td>
+          <td><span class="ddi-pill pill-${escapeHtml(c.risk_category)}">${escapeHtml(c.risk_category)}</span></td>
+          <td>${runwayText}</td>
+          <td>${escapeHtml(formText)}</td>
+          <td>${sigCount}</td>
+          <td>${escapeHtml(c.source_filing_date || "—")}</td>
+          <td>${linksHtml} <button class="ddi-btn" style="padding:3px 8px;font-size:11px;" type="button" onclick="window.__ddiToggleDetail('detail-${i}')">Details</button></td>
+        </tr>
+        <tr id="detail-${i}" class="ddi-detail-row">
+          <td colspan="11">
+            <div class="ddi-detail-box">
+              <div>
+                <h4>Why Flagged (Score Breakdown)</h4>
+                <p style="margin:0 0 8px;">${escapeHtml((c.scoring && c.scoring.summary_explanation) || "")}</p>
+                <ul style="margin:0;padding-left:16px;">${contribsHtml}</ul>
+              </div>
+              <div>
+                <h4>Financial &amp; Data Limitations</h4>
+                <p style="margin:0 0 6px;">Financing Pressure: <strong>${escapeHtml(c.financing_pressure_level || "Unavailable")}</strong> | YoY Share Growth: <strong>${c.share_growth_yoy_pct != null ? Number(c.share_growth_yoy_pct).toFixed(1) + "%" : "N/A"}</strong></p>
+                <ul style="margin:0;padding-left:16px;">${warnHtml}</ul>
+              </div>
+            </div>
+          </td>
+        </tr>`;
+    });
+
+    tbody.innerHTML = html;
+    document.getElementById("ddi-page-info").textContent = `Showing ${startIdx + 1}–${Math.min(startIdx + slice.length, filtered.length)} of ${filtered.length} (Page ${currentPage} of ${totalPages})`;
+  }
+
+  window.__ddiToggleDetail = function (id) {
+    const el = document.getElementById(id);
+    if (el) el.classList.toggle("open");
+  };
+
+  function renderWhatChanged() {
+    const wc = (rawPayload && rawPayload.what_changed_today) || {};
+    const target = document.getElementById("ddi-what-changed-content");
+    const inc = (wc.increased_scores || []).map(x => `${x.ticker} (${x.previous_score} → ${x.current_score})`).join(", ") || "None";
+    const dec = (wc.reduced_scores || []).map(x => `${x.ticker} (${x.previous_score} → ${x.current_score})`).join(", ") || "None";
+    const newsig = (wc.newly_detected_signals || []).map(x => `${x.ticker}: ${x.signal_label} [${x.status}]`).join("; ") || "None";
+    const rem = (wc.removed_or_expired_signals || []).map(x => `${x.ticker}: ${x.signal_label}`).join("; ") || "None";
+    target.innerHTML = `<p><strong>Score Increases:</strong> ${escapeHtml(inc)}</p><p><strong>Score Decreases:</strong> ${escapeHtml(dec)}</p><p><strong>Newly Detected Signals:</strong> ${escapeHtml(newsig)}</p><p><strong>Removed / Expired Signals:</strong> ${escapeHtml(rem)}</p>`;
+  }
+
+  function exportCsv() {
+    const rows = getFilteredCompanies();
+    const headers = ["Rank", "Ticker", "Company", "SharePrice", "RiskScore", "RiskCategory", "CashRunwayMonths", "LatestForm", "SourceFilingDate"];
+    const lines = [headers.join(",")];
+    rows.forEach(c => {
+      lines.push([c.rank, c.ticker, `"${String(c.company_name || "").replace(/"/g, '""')}"`, c.current_share_price ?? "", c.dilution_risk_score, c.risk_category, c.cash_runway_months ?? "", (c.latest_sec_filing && c.latest_sec_filing.form) || "", c.source_filing_date || ""].join(","));
+    });
+    const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "dilution-danger-index.csv";
+    a.click();
+  }
+
+  function exportJson() {
+    if (!rawPayload) return;
+    const blob = new Blob([JSON.stringify(rawPayload, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "dilution-danger-index-latest.json";
+    a.click();
+  }
+
+  document.querySelectorAll(".ddi-tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".ddi-tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeTab = btn.getAttribute("data-tab");
+      currentPage = 1;
+      document.getElementById("ddi-what-changed-panel").classList.toggle("active", activeTab === "what-changed");
+      document.getElementById("ddi-methodology-panel").classList.toggle("active", activeTab === "methodology");
+      document.getElementById("ddi-table-section").style.display = (activeTab === "what-changed" || activeTab === "methodology") ? "none" : "block";
+      if (activeTab === "what-changed") renderWhatChanged();
+      else renderTable();
+    });
+  });
+
+  document.querySelectorAll("table.ddi-table th[data-sort]").forEach(th => {
+    th.addEventListener("click", () => {
+      const key = th.getAttribute("data-sort");
+      if (sortKey === key) sortAsc = !sortAsc;
+      else { sortKey = key; sortAsc = key === "rank" || key === "ticker" || key === "company_name"; }
+      renderTable();
+    });
+  });
+
+  document.getElementById("ddi-search").addEventListener("input", () => { currentPage = 1; renderTable(); });
+  document.getElementById("ddi-risk-filter").addEventListener("change", () => { currentPage = 1; renderTable(); });
+  document.getElementById("ddi-page-size").addEventListener("change", () => { currentPage = 1; renderTable(); });
+  document.getElementById("ddi-prev-page").addEventListener("click", () => { if (currentPage > 1) { currentPage--; renderTable(); } });
+  document.getElementById("ddi-next-page").addEventListener("click", () => { currentPage++; renderTable(); });
+  document.getElementById("ddi-export-csv").addEventListener("click", exportCsv);
+  document.getElementById("ddi-export-json").addEventListener("click", exportJson);
+
+  fetch(jsonUrl, { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+    .then(data => {
+      rawPayload = data;
+      allCompanies = Array.isArray(data.companies) ? data.companies : [];
+      const kpis = data.kpis || {};
+      document.getElementById("ddi-last-updated").textContent = data.generated_at_utc || "—";
+      document.getElementById("ddi-data-as-of").textContent = data.data_as_of_date || "—";
+      const latestFilingDates = allCompanies.map(c => c.source_filing_date).filter(Boolean).sort().reverse();
+      document.getElementById("ddi-source-filing-date").textContent = latestFilingDates[0] || "—";
+      document.getElementById("kpi-monitored").textContent = kpis.companies_monitored ?? allCompanies.length;
+      document.getElementById("kpi-high").textContent = kpis.high_risk_companies ?? 0;
+      document.getElementById("kpi-elevated").textContent = kpis.elevated_risk_companies ?? 0;
+      document.getElementById("kpi-new-signals").textContent = kpis.new_signals_today ?? 0;
+      document.getElementById("kpi-last-success").textContent = kpis.last_successful_update_utc || "—";
+      if (data.is_stale) {
+        const banner = document.getElementById("ddi-stale-banner");
+        banner.style.display = "block";
+        banner.textContent = `WARNING — STALE DATASET: ${data.staleness_message || "Data may be outdated."}`;
+      }
+      if (data.disclaimer) document.getElementById("ddi-disclaimer").textContent = data.disclaimer;
+      renderTable();
+    })
+    .catch(err => {
+      document.getElementById("ddi-table-body").innerHTML = `<tr><td colspan="11" style="padding:20px;color:#fca5a5;">Failed to load ${escapeHtml(jsonUrl)}: ${escapeHtml(err.message)}.</td></tr>`;
+    });
+})();
+</script>

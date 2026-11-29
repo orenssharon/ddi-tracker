@@ -1,0 +1,16 @@
+ticker,cik,company_name,sector,cohort,active,notes
+PLUG,0001093691,Plug Power Inc.,Industrials / Clean Energy,curated_dilution_watch,true,Frequent capital raises and cash burn monitor
+SOUN,0001821747,SoundHound AI Inc.,Technology / AI,curated_dilution_watch,true,Growth AI issuer equity financing monitor
+IONQ,0001814929,IonQ Inc.,Technology / Quantum,curated_dilution_watch,true,Capital-intensive quantum computing monitor
+NVAX,0001000694,Novavax Inc.,Healthcare / Biotech,curated_dilution_watch,true,Biotech liquidity and shelf/ATM monitor
+OPEN,0001801169,Opendoor Technologies Inc.,Real Estate Tech,curated_dilution_watch,true,Rate-sensitive balance sheet and share count monitor
+LCID,0001811210,Lucid Group Inc.,Consumer Cyclical / EV,curated_dilution_watch,true,High capital intensity EV cash runway monitor
+RIVN,0001874178,Rivian Automotive Inc.,Consumer Cyclical / EV,curated_dilution_watch,true,EV capital expenditure and financing monitor
+UPST,0001816274,Upstart Holdings Inc.,Financials / Lending Tech,curated_dilution_watch,true,Credit cycle and capital structure monitor
+CVNA,0001690820,Carvana Co.,Consumer Cyclical / Auto Retail,curated_dilution_watch,true,Debt restructuring and equity issuance history monitor
+SPCE,0001815503,Virgin Galactic Holdings Inc.,Industrials / Aerospace,curated_dilution_watch,true,Pre-commercial cash burn and shelf monitor
+JOBY,0001819848,Joby Aviation Inc.,Industrials / eVTOL,curated_dilution_watch,true,Certification runway and equity raise monitor
+ACHR,0001824502,Archer Aviation Inc.,Industrials / eVTOL,curated_dilution_watch,true,eVTOL cash runway and financing monitor
+SMR,0001829864,NuScale Power Corp.,Utilities / Nuclear SMR,curated_dilution_watch,true,SMR commercialization capital monitor
+CRSP,0001674416,CRISPR Therapeutics AG,Healthcare / Gene Editing,curated_dilution_watch,true,Clinical cash burn and equity offering monitor
+BEAM,0001745999,Beam Therapeutics Inc.,Healthcare / Base Editing,curated_dilution_watch,true,Biotech cash runway monitor
