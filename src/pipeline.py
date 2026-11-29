@@ -16,6 +16,7 @@ from src.facts import CompanyFinancialFacts, FactObservation, extract_company_fa
 from src.filings_parser import DetectedSignal, classify_filing_text, extract_recent_filings_from_submissions
 from src.financial_analysis import analyze_financials
 from src.historical_tracker import append_signals_to_history, evaluate_matured_horizons
+from src.market_data import fetch_latest_prices
 from src.scoring import SCORING_VERSION, score_company
 from src.sec_client import SecEdgarClient
 
@@ -199,12 +200,13 @@ def run_pipeline(
         if limit:
             universe = universe[:limit]
 
+        prices_by_ticker = fetch_latest_prices([e.ticker for e in universe])
+
         for entry in universe:
             processed_count += 1
             cik_to_use = client.normalize_cik(entry.cik)
             sub_res = client.fetch_submissions(cik_to_use)
 
-            # If submissions returns 404, try resolving CIK dynamically once via SEC company_tickers.json
             if not sub_res.ok and sub_res.status_code == 404:
                 resolved_cik = _resolve_cik_from_tickers(client, entry.ticker, cik_to_use)
                 if resolved_cik != cik_to_use:
@@ -257,13 +259,18 @@ def run_pipeline(
             fin_res = analyze_financials(facts_obj, sigs)
             score_res = score_company(sigs, fin_res, as_of_dt)
 
+            share_price = prices_by_ticker.get(entry.ticker.strip().upper())
+            row_warnings = list(fin_res.limitations)
+            if share_price is None:
+                row_warnings.append("Daily share price unavailable from equity market feed.")
+
             companies_rows.append({
                 "ticker": entry.ticker,
                 "cik": cik_to_use,
                 "company_name": entry.company_name,
                 "sector": entry.sector,
                 "cohort": entry.cohort,
-                "current_share_price": None,
+                "current_share_price": share_price,
                 "dilution_risk_score": score_res.score,
                 "risk_category": score_res.risk_category,
                 "cash_runway_months": fin_res.cash_runway_months,
@@ -277,7 +284,7 @@ def run_pipeline(
                 "financials": fin_res.to_dict(),
                 "scoring": score_res.to_dict(),
                 "data_freshness": "sec_edgar_live",
-                "missing_data_warnings": fin_res.limitations,
+                "missing_data_warnings": row_warnings,
             })
 
         data_as_of_date = today_date_str
