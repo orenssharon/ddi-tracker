@@ -2,94 +2,301 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-11-29T16:08:03Z",
+  "generated_at_utc": "2026-11-29T22:41:43Z",
   "data_as_of_date": "2026-11-29",
   "pipeline_status": "partial",
   "is_stale": false,
   "staleness_message": "Dataset refreshed 0 day(s) ago.",
   "kpis": {
-    "companies_monitored": 5,
+    "companies_monitored": 15,
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
-    "new_signals_today": 0,
-    "last_successful_update_utc": "2026-11-29T16:08:03Z"
+    "new_signals_today": 4,
+    "last_successful_update_utc": "2026-11-29T22:41:43Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [],
-    "increased_scores": [],
-    "reduced_scores": [],
-    "newly_detected_signals": [],
-    "removed_or_expired_signals": []
+    "new_filings": [
+      {
+        "ticker": "OPEN",
+        "company_name": "Opendoor Technologies Inc.",
+        "form": "424B5",
+        "filing_date": "2026-11-27",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
+      },
+      {
+        "ticker": "ACHR",
+        "company_name": "Archer Aviation Inc.",
+        "form": "10-Q",
+        "filing_date": "2026-11-09",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000089/achr-20260930.htm"
+      },
+      {
+        "ticker": "JOBY",
+        "company_name": "Joby Aviation Inc.",
+        "form": "10-Q",
+        "filing_date": "2026-11-05",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm"
+      },
+      {
+        "ticker": "LCID",
+        "company_name": "Lucid Group Inc.",
+        "form": "10-Q",
+        "filing_date": "2026-11-09",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm"
+      },
+      {
+        "ticker": "CRSP",
+        "company_name": "CRISPR Therapeutics AG",
+        "form": "10-Q",
+        "filing_date": "2026-11-02",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm"
+      },
+      {
+        "ticker": "NVAX",
+        "company_name": "Novavax Inc.",
+        "form": "10-Q",
+        "filing_date": "2026-11-05",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+      },
+      {
+        "ticker": "PLUG",
+        "company_name": "Plug Power Inc.",
+        "form": "8-K",
+        "filing_date": "2026-11-19",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926129950/tm2630222d1_8k.htm"
+      },
+      {
+        "ticker": "RIVN",
+        "company_name": "Rivian Automotive Inc.",
+        "form": "8-K",
+        "filing_date": "2026-11-17",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm"
+      },
+      {
+        "ticker": "BEAM",
+        "company_name": "Beam Therapeutics Inc.",
+        "form": "10-Q",
+        "filing_date": "2026-11-03",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
+      },
+      {
+        "ticker": "CVNA",
+        "company_name": "Carvana Co.",
+        "form": "10-Q",
+        "filing_date": "2026-10-28",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000067/cvna-20260930.htm"
+      },
+      {
+        "ticker": "SMR",
+        "company_name": "NuScale Power Corp.",
+        "form": "10-Q",
+        "filing_date": "2026-11-05",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm"
+      }
+    ],
+    "increased_scores": [
+      {
+        "ticker": "CRSP",
+        "company_name": "CRISPR Therapeutics AG",
+        "previous_score": 0,
+        "current_score": 11,
+        "delta": 11
+      },
+      {
+        "ticker": "NVAX",
+        "company_name": "Novavax Inc.",
+        "previous_score": 5,
+        "current_score": 11,
+        "delta": 6
+      }
+    ],
+    "reduced_scores": [
+      {
+        "ticker": "PLUG",
+        "company_name": "Plug Power Inc.",
+        "previous_score": 56,
+        "current_score": 11,
+        "delta": -45
+      },
+      {
+        "ticker": "IONQ",
+        "company_name": "IonQ Inc.",
+        "previous_score": 15,
+        "current_score": 0,
+        "delta": -15
+      },
+      {
+        "ticker": "SOUN",
+        "company_name": "SoundHound AI Inc.",
+        "previous_score": 15,
+        "current_score": 0,
+        "delta": -15
+      }
+    ],
+    "newly_detected_signals": [
+      {
+        "ticker": "OPEN",
+        "signal_label": "Prospectus Supplement (424B5)",
+        "status": "active",
+        "filing_date": "2026-11-27",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
+      },
+      {
+        "ticker": "OPEN",
+        "signal_label": "ATM Offering / Equity Distribution",
+        "status": "active",
+        "filing_date": "2026-11-27",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
+      },
+      {
+        "ticker": "OPEN",
+        "signal_label": "Convertible Notes / Preferred Stock",
+        "status": "unclear",
+        "filing_date": "2026-11-27",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
+      },
+      {
+        "ticker": "OPEN",
+        "signal_label": "Share Issuance / Dilution Notice",
+        "status": "unclear",
+        "filing_date": "2026-11-27",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
+      }
+    ],
+    "removed_or_expired_signals": [
+      {
+        "ticker": "PLUG",
+        "signal_label": "ATM Offering / Equity Distribution",
+        "filing_date": "2026-11-24",
+        "reason": "No longer active in current scored set (expired or superseded)"
+      },
+      {
+        "ticker": "PLUG",
+        "signal_label": "Prospectus Supplement (424B5)",
+        "filing_date": "2026-11-24",
+        "reason": "No longer active in current scored set (expired or superseded)"
+      },
+      {
+        "ticker": "IONQ",
+        "signal_label": "Securities Purchase / PIPE / Direct Offering",
+        "filing_date": "2026-11-15",
+        "reason": "No longer active in current scored set (expired or superseded)"
+      },
+      {
+        "ticker": "SOUN",
+        "signal_label": "Shelf Registration (S-3 / F-3)",
+        "filing_date": "2026-11-20",
+        "reason": "No longer active in current scored set (expired or superseded)"
+      }
+    ]
   },
   "companies": [
     {
-      "ticker": "PLUG",
-      "cik": "0001093691",
-      "company_name": "Plug Power Inc.",
-      "sector": "Industrials / Clean Energy",
+      "ticker": "OPEN",
+      "cik": "0001801169",
+      "company_name": "Opendoor Technologies Inc.",
+      "sector": "Real Estate Tech",
       "cohort": "curated_dilution_watch",
       "current_share_price": null,
-      "dilution_risk_score": 56,
+      "dilution_risk_score": 71,
       "risk_category": "Elevated",
-      "cash_runway_months": 3.8947368421052633,
-      "share_growth_yoy_pct": 24.342105263157894,
+      "cash_runway_months": 1.5200445434298442,
+      "share_growth_yoy_pct": 20.365447463528476,
       "financing_pressure_level": "High",
       "latest_sec_filing": {
+        "ticker": "OPEN",
+        "cik": "0001801169",
+        "accession_number": "0001140361-26-045884",
+        "filing_date": "2026-11-27",
         "form": "424B5",
-        "filing_date": "2026-11-24",
-        "accession_number": "0001093691-26-000112",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691"
+        "primary_document": "ny20086551x1_424b5.htm",
+        "primary_doc_description": "424B5",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
       },
-      "source_filing_date": "2026-11-24",
+      "source_filing_date": "2026-11-27",
       "evidence_links": [
-        "https://www.sec.gov/edgar/browse/?CIK=0001093691"
+        "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm"
       ],
       "signals": [
         {
-          "signal_id": "PLUG:0001093691-26-000112:prospectus_supplement_424b5",
+          "signal_id": "OPEN:0001140361-26-045884:prospectus_supplement_424b5",
           "signal_type": "prospectus_supplement_424b5",
           "signal_label": "Prospectus Supplement (424B5)",
           "status": "active",
           "is_actionable_signal": true,
           "confidence": 0.9,
           "form": "424B5",
-          "filing_date": "2026-11-24",
-          "accession_number": "0001093691-26-000112",
-          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691",
+          "filing_date": "2026-11-27",
+          "accession_number": "0001140361-26-045884",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
           "matched_terms": [
             "424B5 Prospectus Supplement"
           ],
-          "context_excerpt": "Prospectus supplement pursuant to Rule 424(b)(5) under an existing shelf registration and at-the-market sales agreement up to $250 million.",
+          "context_excerpt": "424B5 1 ny20086551x1_424b5.htm 424B5 TABLE OF CONTENTS Filed Pursuant to Rule&#160;424(b)(5) Registration No. 333-279080 PROSPECTUS SUPPLEMENT (To Prospectus dated May&#160;2, 2024) Up to $300 Million &#8201; Common Stock We have entered into a sales agreement...",
           "rationale": "424B5 filing indicates a prospectus supplement tied to a specific offering or ATM takedown."
         },
         {
-          "signal_id": "PLUG:0001093691-26-000112:atm_program",
+          "signal_id": "OPEN:0001140361-26-045884:atm_program",
           "signal_type": "atm_program",
           "signal_label": "ATM Offering / Equity Distribution",
           "status": "active",
           "is_actionable_signal": true,
           "confidence": 0.9,
           "form": "424B5",
-          "filing_date": "2026-11-24",
-          "accession_number": "0001093691-26-000112",
-          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691",
+          "filing_date": "2026-11-27",
+          "accession_number": "0001140361-26-045884",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
           "matched_terms": [
-            "at-the-market",
             "sales agreement"
           ],
-          "context_excerpt": "Prospectus supplement pursuant to Rule 424(b)(5) under an existing shelf registration and at-the-market sales agreement up to $250 million.",
+          "context_excerpt": "...4(b)(5) Registration No. 333-279080 PROSPECTUS SUPPLEMENT (To Prospectus dated May&#160;2, 2024) Up to $300 Million &#8201; Common Stock We have entered into a sales agreement with Virtu Americas LLC (the &#8220;Sales Agent&#8221;) relating to shares of our common stock offered by this prospectus supplement and the accompanying prosp...",
           "rationale": "Context indicates an active or newly entered financing/offering agreement."
+        },
+        {
+          "signal_id": "OPEN:0001140361-26-045884:convertible_securities",
+          "signal_type": "convertible_securities",
+          "signal_label": "Convertible Notes / Preferred Stock",
+          "status": "unclear",
+          "is_actionable_signal": true,
+          "confidence": 0.55,
+          "form": "424B5",
+          "filing_date": "2026-11-27",
+          "accession_number": "0001140361-26-045884",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+          "matched_terms": [
+            "convertible notes"
+          ],
+          "context_excerpt": "...lders. Sales of the shares issued upon conversion, or the expectation of such sales, could adversely affect the price of our common stock. The existence of the convertible notes may also encourage hedging or arbitrage, including short sales of our common stock, which could adversely affect its market price. S-5 TABLE OF CONTENTS The ac...",
+          "rationale": "Financing keyword detected; context is ambiguous and requires manual filing review."
+        },
+        {
+          "signal_id": "OPEN:0001140361-26-045884:share_issuance_notice",
+          "signal_type": "share_issuance_notice",
+          "signal_label": "Share Issuance / Dilution Notice",
+          "status": "unclear",
+          "is_actionable_signal": true,
+          "confidence": 0.55,
+          "form": "424B5",
+          "filing_date": "2026-11-27",
+          "accession_number": "0001140361-26-045884",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+          "matched_terms": [
+            "additional shares of common stock"
+          ],
+          "context_excerpt": "...notes convert into shares of our common stock, new options or restricted stock units are issued under our stock-based compensation plans, or we otherwise issue additional shares of common stock in the future, there will be further dilution to any investors participating in this offering. If we raise additional capital through the sale of equity or con...",
+          "rationale": "Financing keyword detected; context is ambiguous and requires manual filing review."
         }
       ],
       "financials": {
-        "cash_available": 185000000.0,
-        "quarterly_operating_cash_flow": -142500000.0,
-        "monthly_cash_burn": 47500000.0,
-        "cash_runway_months": 3.9,
-        "shares_current": 945000000.0,
-        "shares_prior": 760000000.0,
-        "share_growth_yoy_pct": 24.34,
+        "cash_available": 910000000.0,
+        "quarterly_operating_cash_flow": -1796000000.0,
+        "monthly_cash_burn": 598666666.67,
+        "cash_runway_months": 1.5,
+        "shares_current": 930238919.0,
+        "shares_prior": 772845479.0,
+        "share_growth_yoy_pct": 20.37,
         "financing_pressure_level": "High",
         "limitations": [
           "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
@@ -97,10 +304,10 @@
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
         ],
-        "metrics_as_of_date": "2026-09-30"
+        "metrics_as_of_date": "2026-10-29"
       },
       "scoring": {
-        "score": 56,
+        "score": 71,
         "risk_category": "Elevated",
         "scoring_version": "1.0.0",
         "contributions": [
@@ -110,10 +317,10 @@
             "raw_points": 28.0,
             "recency_weight": 1.0,
             "weighted_points": 23.77,
-            "filing_date": "2026-11-24",
-            "age_days": 5,
-            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691",
-            "explanation": "424B5 filing indicates a prospectus supplement tied to a specific offering or ATM takedown. Base=28 pts, age=5d (weight 100%), confidence=0.90 -> +25.2 pts."
+            "filing_date": "2026-11-27",
+            "age_days": 2,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+            "explanation": "424B5 filing indicates a prospectus supplement tied to a specific offering or ATM takedown. Base=28 pts, age=2d (weight 100%), confidence=0.90 -> +25.2 pts."
           },
           {
             "factor_key": "atm_program",
@@ -121,10 +328,32 @@
             "raw_points": 25.0,
             "recency_weight": 1.0,
             "weighted_points": 21.23,
-            "filing_date": "2026-11-24",
-            "age_days": 5,
-            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691",
-            "explanation": "Context indicates an active or newly entered financing/offering agreement. Base=25 pts, age=5d (weight 100%), confidence=0.90 -> +22.5 pts."
+            "filing_date": "2026-11-27",
+            "age_days": 2,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+            "explanation": "Context indicates an active or newly entered financing/offering agreement. Base=25 pts, age=2d (weight 100%), confidence=0.90 -> +22.5 pts."
+          },
+          {
+            "factor_key": "convertible_securities",
+            "label": "Convertible Notes / Preferred Stock [unclear]",
+            "raw_points": 14.0,
+            "recency_weight": 1.0,
+            "weighted_points": 9.1,
+            "filing_date": "2026-11-27",
+            "age_days": 2,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=14 pts, age=2d (weight 100%), confidence=0.55 -> +9.1 pts."
+          },
+          {
+            "factor_key": "share_issuance_notice",
+            "label": "Share Issuance / Dilution Notice [unclear]",
+            "raw_points": 10.0,
+            "recency_weight": 1.0,
+            "weighted_points": 6.5,
+            "filing_date": "2026-11-27",
+            "age_days": 2,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=10 pts, age=2d (weight 100%), confidence=0.55 -> +6.5 pts."
           },
           {
             "factor_key": "cash_runway_lt_6m",
@@ -132,10 +361,10 @@
             "raw_points": 15.0,
             "recency_weight": 0.4,
             "weighted_points": 6.0,
-            "filing_date": "2026-09-30",
-            "age_days": 60,
+            "filing_date": "2026-10-29",
+            "age_days": 31,
             "source_url": null,
-            "explanation": "Estimated cash runway is 3.9 months (<6m threshold), weighted at 40% -> +6.0 pts."
+            "explanation": "Estimated cash runway is 1.5 months (<6m threshold), weighted at 40% -> +6.0 pts."
           },
           {
             "factor_key": "share_growth_gt_5pct",
@@ -143,313 +372,278 @@
             "raw_points": 12.0,
             "recency_weight": 0.4,
             "weighted_points": 4.8,
-            "filing_date": "2026-09-30",
-            "age_days": 60,
+            "filing_date": "2026-10-29",
+            "age_days": 31,
             "source_url": null,
-            "explanation": "Reported share count rose 24.3% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
+            "explanation": "Reported share count rose 20.4% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
         ],
         "suppressed_or_capped_notes": [
           "Capped offering_and_shelf_group from 47.7 to 45.0 pts to prevent overlap inflation."
         ],
-        "summary_explanation": "Score 56/100 (Elevated) driven primarily by: Prospectus Supplement (424B5) [active] (+23.8), ATM Offering / Equity Distribution [active] (+21.2), Cash Runway < 6 Months (+6.0)."
+        "summary_explanation": "Score 71/100 (Elevated) driven primarily by: Prospectus Supplement (424B5) [active] (+23.8), ATM Offering / Equity Distribution [active] (+21.2), Convertible Notes / Preferred Stock [unclear] (+9.1)."
       },
-      "data_freshness": "demo_fixture",
+      "data_freshness": "sec_edgar_live",
       "missing_data_warnings": [
         "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Real-time equity price feed not configured (null by design)."
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
       "rank": 1
     },
     {
-      "ticker": "IONQ",
-      "cik": "0001814929",
-      "company_name": "IonQ Inc.",
-      "sector": "Technology / Quantum",
+      "ticker": "ACHR",
+      "cik": "0001824502",
+      "company_name": "Archer Aviation Inc.",
+      "sector": "Industrials / eVTOL",
       "cohort": "curated_dilution_watch",
       "current_share_price": null,
-      "dilution_risk_score": 15,
+      "dilution_risk_score": 20,
       "risk_category": "Low",
-      "cash_runway_months": 21.333333333333332,
-      "share_growth_yoy_pct": 7.6923076923076925,
-      "financing_pressure_level": "Moderate",
+      "cash_runway_months": 5.010210593490747,
+      "share_growth_yoy_pct": 20.145432670490663,
+      "financing_pressure_level": "High",
       "latest_sec_filing": {
-        "form": "8-K",
-        "filing_date": "2026-11-15",
-        "accession_number": "0001814929-26-000031",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001814929"
+        "ticker": "ACHR",
+        "cik": "0001824502",
+        "accession_number": "0001824502-26-000089",
+        "filing_date": "2026-11-09",
+        "form": "10-Q",
+        "primary_document": "achr-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000089/achr-20260930.htm"
       },
-      "source_filing_date": "2026-11-15",
+      "source_filing_date": "2026-11-09",
       "evidence_links": [
-        "https://www.sec.gov/edgar/browse/?CIK=0001814929"
+        "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000089/achr-20260930.htm"
       ],
-      "signals": [
-        {
-          "signal_id": "IONQ:0001814929-26-000031:securities_purchase_agreement",
-          "signal_type": "securities_purchase_agreement",
-          "signal_label": "Securities Purchase / PIPE / Direct Offering",
-          "status": "announced",
-          "is_actionable_signal": true,
-          "confidence": 0.9,
-          "form": "8-K",
-          "filing_date": "2026-11-15",
-          "accession_number": "0001814929-26-000031",
-          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001814929",
-          "matched_terms": [
-            "securities purchase agreement",
-            "private placement"
-          ],
-          "context_excerpt": "Entered into a securities purchase agreement with institutional investors for a private placement of common stock.",
-          "rationale": "Context indicates an active or newly entered financing/offering agreement."
-        }
-      ],
+      "signals": [],
       "financials": {
-        "cash_available": 320000000.0,
-        "quarterly_operating_cash_flow": -45000000.0,
-        "monthly_cash_burn": 15000000.0,
-        "cash_runway_months": 21.3,
-        "shares_current": 224000000.0,
-        "shares_prior": 208000000.0,
-        "share_growth_yoy_pct": 7.69,
-        "financing_pressure_level": "Moderate",
+        "cash_available": 785100000.0,
+        "quarterly_operating_cash_flow": -470100000.0,
+        "monthly_cash_burn": 156700000.0,
+        "cash_runway_months": 5.0,
+        "shares_current": 782557115.0,
+        "shares_prior": 651341543.0,
+        "share_growth_yoy_pct": 20.15,
+        "financing_pressure_level": "High",
         "limitations": [
           "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
         ],
-        "metrics_as_of_date": "2026-09-30"
+        "metrics_as_of_date": "2026-11-04"
       },
       "scoring": {
-        "score": 15,
+        "score": 20,
         "risk_category": "Low",
         "scoring_version": "1.0.0",
         "contributions": [
           {
-            "factor_key": "securities_purchase_agreement",
-            "label": "Securities Purchase / PIPE / Direct Offering [announced]",
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
             "raw_points": 15.0,
             "recency_weight": 0.75,
-            "weighted_points": 10.12,
-            "filing_date": "2026-11-15",
-            "age_days": 14,
-            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001814929",
-            "explanation": "Context indicates an active or newly entered financing/offering agreement. Base=15 pts, age=14d (weight 75%), confidence=0.90 -> +10.1 pts."
+            "weighted_points": 11.25,
+            "filing_date": "2026-11-04",
+            "age_days": 25,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 5.0 months (<6m threshold), weighted at 75% -> +11.2 pts."
           },
           {
             "factor_key": "share_growth_gt_5pct",
             "label": "YoY Share Count Growth > 5%",
             "raw_points": 12.0,
-            "recency_weight": 0.4,
-            "weighted_points": 4.8,
-            "filing_date": "2026-09-30",
-            "age_days": 60,
+            "recency_weight": 0.75,
+            "weighted_points": 9.0,
+            "filing_date": "2026-11-04",
+            "age_days": 25,
             "source_url": null,
-            "explanation": "Reported share count rose 7.7% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
+            "explanation": "Reported share count rose 20.1% YoY (>5% threshold); weighted at 75% -> +9.0 pts."
           }
         ],
         "suppressed_or_capped_notes": [],
-        "summary_explanation": "Score 15/100 (Low) driven primarily by: Securities Purchase / PIPE / Direct Offering [announced] (+10.1), YoY Share Count Growth > 5% (+4.8)."
+        "summary_explanation": "Score 20/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2), YoY Share Count Growth > 5% (+9.0)."
       },
-      "data_freshness": "demo_fixture",
+      "data_freshness": "sec_edgar_live",
       "missing_data_warnings": [
         "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Real-time equity price feed not configured (null by design)."
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
       "rank": 2
     },
     {
-      "ticker": "SOUN",
-      "cik": "0001821747",
-      "company_name": "SoundHound AI Inc.",
-      "sector": "Technology / AI",
+      "ticker": "JOBY",
+      "cik": "0001819848",
+      "company_name": "Joby Aviation Inc.",
+      "sector": "Industrials / eVTOL",
       "cohort": "curated_dilution_watch",
       "current_share_price": null,
-      "dilution_risk_score": 15,
+      "dilution_risk_score": 20,
       "risk_category": "Low",
-      "cash_runway_months": 12.363636363636363,
-      "share_growth_yoy_pct": 17.01492537313433,
-      "financing_pressure_level": "Moderate",
+      "cash_runway_months": 3.217852449204988,
+      "share_growth_yoy_pct": 11.500441015486913,
+      "financing_pressure_level": "High",
       "latest_sec_filing": {
-        "form": "S-3",
-        "filing_date": "2026-11-20",
-        "accession_number": "0001821747-26-000084",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001821747"
+        "ticker": "JOBY",
+        "cik": "0001819848",
+        "accession_number": "0001819848-26-000533",
+        "filing_date": "2026-11-05",
+        "form": "10-Q",
+        "primary_document": "joby-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm"
       },
-      "source_filing_date": "2026-11-20",
+      "source_filing_date": "2026-11-05",
       "evidence_links": [
-        "https://www.sec.gov/edgar/browse/?CIK=0001821747"
+        "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000533/joby-20260930.htm"
       ],
-      "signals": [
-        {
-          "signal_id": "SOUN:0001821747-26-000084:shelf_registration",
-          "signal_type": "shelf_registration",
-          "signal_label": "Shelf Registration (S-3 / F-3)",
-          "status": "proposed",
-          "is_actionable_signal": true,
-          "confidence": 0.78,
-          "form": "S-3",
-          "filing_date": "2026-11-20",
-          "accession_number": "0001821747-26-000084",
-          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001821747",
-          "matched_terms": [
-            "Form S-3"
-          ],
-          "context_excerpt": "Form S-3 shelf registration statement to offer and sell securities from time to time subject to market conditions.",
-          "rationale": "S-3 shelf registration establishes capacity to issue securities; does not confirm an immediate sale."
-        }
-      ],
+      "signals": [],
       "financials": {
-        "cash_available": 136000000.0,
-        "quarterly_operating_cash_flow": -33000000.0,
-        "monthly_cash_burn": 11000000.0,
-        "cash_runway_months": 12.4,
-        "shares_current": 392000000.0,
-        "shares_prior": 335000000.0,
-        "share_growth_yoy_pct": 17.01,
-        "financing_pressure_level": "Moderate",
+        "cash_available": 521527000.0,
+        "quarterly_operating_cash_flow": -486219000.0,
+        "monthly_cash_burn": 162073000.0,
+        "cash_runway_months": 3.2,
+        "shares_current": 1016642259.0,
+        "shares_prior": 911783173.0,
+        "share_growth_yoy_pct": 11.5,
+        "financing_pressure_level": "High",
         "limitations": [
           "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
         ],
-        "metrics_as_of_date": "2026-09-30"
+        "metrics_as_of_date": "2026-11-02"
       },
       "scoring": {
-        "score": 15,
+        "score": 20,
         "risk_category": "Low",
         "scoring_version": "1.0.0",
         "contributions": [
           {
-            "factor_key": "shelf_registration",
-            "label": "Shelf Registration (S-3 / F-3) [proposed]",
-            "raw_points": 18.0,
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
             "recency_weight": 0.75,
-            "weighted_points": 10.53,
-            "filing_date": "2026-11-20",
-            "age_days": 9,
-            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001821747",
-            "explanation": "S-3 shelf registration establishes capacity to issue securities; does not confirm an immediate sale. Base=18 pts, age=9d (weight 75%), confidence=0.78 -> +10.5 pts."
+            "weighted_points": 11.25,
+            "filing_date": "2026-11-02",
+            "age_days": 27,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 3.2 months (<6m threshold), weighted at 75% -> +11.2 pts."
           },
           {
             "factor_key": "share_growth_gt_5pct",
             "label": "YoY Share Count Growth > 5%",
             "raw_points": 12.0,
-            "recency_weight": 0.4,
-            "weighted_points": 4.8,
-            "filing_date": "2026-09-30",
-            "age_days": 60,
+            "recency_weight": 0.75,
+            "weighted_points": 9.0,
+            "filing_date": "2026-11-02",
+            "age_days": 27,
             "source_url": null,
-            "explanation": "Reported share count rose 17.0% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
+            "explanation": "Reported share count rose 11.5% YoY (>5% threshold); weighted at 75% -> +9.0 pts."
           }
         ],
         "suppressed_or_capped_notes": [],
-        "summary_explanation": "Score 15/100 (Low) driven primarily by: Shelf Registration (S-3 / F-3) [proposed] (+10.5), YoY Share Count Growth > 5% (+4.8)."
+        "summary_explanation": "Score 20/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2), YoY Share Count Growth > 5% (+9.0)."
       },
-      "data_freshness": "demo_fixture",
+      "data_freshness": "sec_edgar_live",
       "missing_data_warnings": [
         "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Real-time equity price feed not configured (null by design)."
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
       "rank": 3
     },
     {
-      "ticker": "NVAX",
-      "cik": "0001000694",
-      "company_name": "Novavax Inc.",
-      "sector": "Healthcare / Biotech",
+      "ticker": "LCID",
+      "cik": "0001811210",
+      "company_name": "Lucid Group Inc.",
+      "sector": "Consumer Cyclical / EV",
       "cohort": "curated_dilution_watch",
       "current_share_price": null,
-      "dilution_risk_score": 5,
+      "dilution_risk_score": 20,
       "risk_category": "Low",
-      "cash_runway_months": 22.77777777777778,
-      "share_growth_yoy_pct": 10.638297872340425,
-      "financing_pressure_level": "Moderate",
+      "cash_runway_months": 0.8834668076555442,
+      "share_growth_yoy_pct": 22.23670176521832,
+      "financing_pressure_level": "High",
       "latest_sec_filing": {
-        "form": "8-K",
-        "filing_date": "2026-11-18",
-        "accession_number": "0001000694-26-000045",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001000694"
+        "ticker": "LCID",
+        "cik": "0001811210",
+        "accession_number": "0001628280-26-072216",
+        "filing_date": "2026-11-09",
+        "form": "10-Q",
+        "primary_document": "lcid-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm"
       },
-      "source_filing_date": "2026-11-18",
+      "source_filing_date": "2026-11-09",
       "evidence_links": [
-        "https://www.sec.gov/edgar/browse/?CIK=0001000694"
+        "https://www.sec.gov/Archives/edgar/data/1811210/000162828026072216/lcid-20260930.htm"
       ],
-      "signals": [
-        {
-          "signal_id": "NVAX:0001000694-26-000045:atm_program",
-          "signal_type": "atm_program",
-          "signal_label": "ATM Offering / Equity Distribution",
-          "status": "terminated",
-          "is_actionable_signal": false,
-          "confidence": 0.85,
-          "form": "8-K",
-          "filing_date": "2026-11-18",
-          "accession_number": "0001000694-26-000045",
-          "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001000694",
-          "matched_terms": [
-            "equity distribution agreement"
-          ],
-          "context_excerpt": "The company terminated its prior equity distribution agreement; no active ATM sales are currently occurring under that agreement.",
-          "rationale": "Context indicates agreement/program was terminated or suspended."
-        }
-      ],
+      "signals": [],
       "financials": {
-        "cash_available": 410000000.0,
-        "quarterly_operating_cash_flow": -54000000.0,
-        "monthly_cash_burn": 18000000.0,
-        "cash_runway_months": 22.8,
-        "shares_current": 156000000.0,
-        "shares_prior": 141000000.0,
-        "share_growth_yoy_pct": 10.64,
-        "financing_pressure_level": "Moderate",
+        "cash_available": 930742000.0,
+        "quarterly_operating_cash_flow": -3160533000.0,
+        "monthly_cash_burn": 1053511000.0,
+        "cash_runway_months": 0.9,
+        "shares_current": 396252830.0,
+        "shares_prior": 324168457.0,
+        "share_growth_yoy_pct": 22.24,
+        "financing_pressure_level": "High",
         "limitations": [
           "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
         ],
-        "metrics_as_of_date": "2026-09-30"
+        "metrics_as_of_date": "2026-11-03"
       },
       "scoring": {
-        "score": 5,
+        "score": 20,
         "risk_category": "Low",
         "scoring_version": "1.0.0",
         "contributions": [
           {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.75,
+            "weighted_points": 11.25,
+            "filing_date": "2026-11-03",
+            "age_days": 26,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 0.9 months (<6m threshold), weighted at 75% -> +11.2 pts."
+          },
+          {
             "factor_key": "share_growth_gt_5pct",
             "label": "YoY Share Count Growth > 5%",
             "raw_points": 12.0,
-            "recency_weight": 0.4,
-            "weighted_points": 4.8,
-            "filing_date": "2026-09-30",
-            "age_days": 60,
+            "recency_weight": 0.75,
+            "weighted_points": 9.0,
+            "filing_date": "2026-11-03",
+            "age_days": 26,
             "source_url": null,
-            "explanation": "Reported share count rose 10.6% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
+            "explanation": "Reported share count rose 22.2% YoY (>5% threshold); weighted at 75% -> +9.0 pts."
           }
         ],
-        "suppressed_or_capped_notes": [
-          "Excluded non-actionable ATM Offering / Equity Distribution (terminated) from 2026-11-18: Context indicates agreement/program was terminated or suspended."
-        ],
-        "summary_explanation": "Score 5/100 (Low) driven primarily by: YoY Share Count Growth > 5% (+4.8)."
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 20/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2), YoY Share Count Growth > 5% (+9.0)."
       },
-      "data_freshness": "demo_fixture",
+      "data_freshness": "sec_edgar_live",
       "missing_data_warnings": [
         "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Real-time equity price feed not configured (null by design)."
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
       "rank": 4
     },
@@ -460,36 +654,424 @@
       "sector": "Healthcare / Gene Editing",
       "cohort": "curated_dilution_watch",
       "current_share_price": null,
-      "dilution_risk_score": 0,
+      "dilution_risk_score": 11,
       "risk_category": "Low",
-      "cash_runway_months": 74.0,
-      "share_growth_yoy_pct": 2.976190476190476,
-      "financing_pressure_level": "Low",
+      "cash_runway_months": 2.0422683007242655,
+      "share_growth_yoy_pct": 1.7844447452715042,
+      "financing_pressure_level": "High",
       "latest_sec_filing": {
+        "ticker": "CRSP",
+        "cik": "0001674416",
+        "accession_number": "0001193125-26-443665",
+        "filing_date": "2026-11-02",
         "form": "10-Q",
-        "filing_date": "2026-11-05",
-        "accession_number": "0001674416-26-000022",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001674416"
+        "primary_document": "crsp-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm"
       },
-      "source_filing_date": "2026-11-05",
+      "source_filing_date": "2026-11-02",
       "evidence_links": [
-        "https://www.sec.gov/edgar/browse/?CIK=0001674416"
+        "https://www.sec.gov/Archives/edgar/data/1674416/000119312526443665/crsp-20260930.htm"
       ],
       "signals": [],
       "financials": {
-        "cash_available": 1850000000.0,
-        "quarterly_operating_cash_flow": -75000000.0,
-        "monthly_cash_burn": 25000000.0,
-        "cash_runway_months": 74.0,
-        "shares_current": 86500000.0,
-        "shares_prior": 84000000.0,
-        "share_growth_yoy_pct": 2.98,
-        "financing_pressure_level": "Low",
+        "cash_available": 192027000.0,
+        "quarterly_operating_cash_flow": -282079000.0,
+        "monthly_cash_burn": 94026333.33,
+        "cash_runway_months": 2.0,
+        "shares_current": 97000813.0,
+        "shares_prior": 95300233.0,
+        "share_growth_yoy_pct": 1.78,
+        "financing_pressure_level": "High",
         "limitations": [
           "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+        ],
+        "metrics_as_of_date": "2026-10-30"
+      },
+      "scoring": {
+        "score": 11,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.75,
+            "weighted_points": 11.25,
+            "filing_date": "2026-10-30",
+            "age_days": 30,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 2.0 months (<6m threshold), weighted at 75% -> +11.2 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 11/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+      ],
+      "rank": 5
+    },
+    {
+      "ticker": "NVAX",
+      "cik": "0001000694",
+      "company_name": "Novavax Inc.",
+      "sector": "Healthcare / Biotech",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 11,
+      "risk_category": "Low",
+      "cash_runway_months": 3.3456575358947624,
+      "share_growth_yoy_pct": 1.5446335529644353,
+      "financing_pressure_level": "High",
+      "latest_sec_filing": {
+        "ticker": "NVAX",
+        "cik": "0001000694",
+        "accession_number": "0001000694-26-000022",
+        "filing_date": "2026-11-05",
+        "form": "10-Q",
+        "primary_document": "nvax-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+      },
+      "source_filing_date": "2026-11-05",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1000694/000100069426000022/nvax-20260930.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 222455000.0,
+        "quarterly_operating_cash_flow": -199472000.0,
+        "monthly_cash_burn": 66490666.67,
+        "cash_runway_months": 3.3,
+        "shares_current": 165009009.0,
+        "shares_prior": 162498995.0,
+        "share_growth_yoy_pct": 1.54,
+        "financing_pressure_level": "High",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+        ],
+        "metrics_as_of_date": "2026-10-31"
+      },
+      "scoring": {
+        "score": 11,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.75,
+            "weighted_points": 11.25,
+            "filing_date": "2026-10-31",
+            "age_days": 29,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 3.3 months (<6m threshold), weighted at 75% -> +11.2 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 11/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+      ],
+      "rank": 6
+    },
+    {
+      "ticker": "PLUG",
+      "cik": "0001093691",
+      "company_name": "Plug Power Inc.",
+      "sector": "Industrials / Clean Energy",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 11,
+      "risk_category": "Low",
+      "cash_runway_months": 1.255418454098744,
+      "share_growth_yoy_pct": 0.5350319998981304,
+      "financing_pressure_level": "High",
+      "latest_sec_filing": {
+        "ticker": "PLUG",
+        "cik": "0001093691",
+        "accession_number": "0001104659-26-129950",
+        "filing_date": "2026-11-19",
+        "form": "8-K",
+        "primary_document": "tm2630222d1_8k.htm",
+        "primary_doc_description": "FORM 8-K",
+        "items": "7.01,9.01",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926129950/tm2630222d1_8k.htm"
+      },
+      "source_filing_date": "2026-11-19",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1093691/000110465926129950/tm2630222d1_8k.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 134131000.0,
+        "quarterly_operating_cash_flow": -320525000.0,
+        "monthly_cash_burn": 106841666.67,
+        "cash_runway_months": 1.3,
+        "shares_current": 1398871823.0,
+        "shares_prior": 1391427242.0,
+        "share_growth_yoy_pct": 0.54,
+        "financing_pressure_level": "High",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+        ],
+        "metrics_as_of_date": "2026-11-04"
+      },
+      "scoring": {
+        "score": 11,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.75,
+            "weighted_points": 11.25,
+            "filing_date": "2026-11-04",
+            "age_days": 25,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 1.3 months (<6m threshold), weighted at 75% -> +11.2 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 11/100 (Low) driven primarily by: Cash Runway < 6 Months (+11.2)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+      ],
+      "rank": 7
+    },
+    {
+      "ticker": "RIVN",
+      "cik": "0001874178",
+      "company_name": "Rivian Automotive Inc.",
+      "sector": "Consumer Cyclical / EV",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 11,
+      "risk_category": "Low",
+      "cash_runway_months": 5.40400410677618,
+      "share_growth_yoy_pct": 17.741935483870968,
+      "financing_pressure_level": "High",
+      "latest_sec_filing": {
+        "ticker": "RIVN",
+        "cik": "0001874178",
+        "accession_number": "0001874178-26-000073",
+        "filing_date": "2026-11-17",
+        "form": "8-K",
+        "primary_document": "rivn-20261115.htm",
+        "primary_doc_description": "8-K",
+        "items": "3.03,5.03,8.01,9.01",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm"
+      },
+      "source_filing_date": "2026-11-17",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000073/rivn-20261115.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 3509000000.0,
+        "quarterly_operating_cash_flow": -1948000000.0,
+        "monthly_cash_burn": 649333333.33,
+        "cash_runway_months": 5.4,
+        "shares_current": 1460000000.0,
+        "shares_prior": 1240000000.0,
+        "share_growth_yoy_pct": 17.74,
+        "financing_pressure_level": "High",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+        ],
+        "metrics_as_of_date": "2026-09-30"
+      },
+      "scoring": {
+        "score": 11,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.4,
+            "weighted_points": 6.0,
+            "filing_date": "2026-09-30",
+            "age_days": 60,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 5.4 months (<6m threshold), weighted at 40% -> +6.0 pts."
+          },
+          {
+            "factor_key": "share_growth_gt_5pct",
+            "label": "YoY Share Count Growth > 5%",
+            "raw_points": 12.0,
+            "recency_weight": 0.4,
+            "weighted_points": 4.8,
+            "filing_date": "2026-09-30",
+            "age_days": 60,
+            "source_url": null,
+            "explanation": "Reported share count rose 17.7% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 11/100 (Low) driven primarily by: Cash Runway < 6 Months (+6.0), YoY Share Count Growth > 5% (+4.8)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+      ],
+      "rank": 8
+    },
+    {
+      "ticker": "BEAM",
+      "cik": "0001745999",
+      "company_name": "Beam Therapeutics Inc.",
+      "sector": "Healthcare / Base Editing",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 6,
+      "risk_category": "Low",
+      "cash_runway_months": 2.095255717078698,
+      "share_growth_yoy_pct": 1.9913290122140892,
+      "financing_pressure_level": "High",
+      "latest_sec_filing": {
+        "ticker": "BEAM",
+        "cik": "0001745999",
+        "accession_number": "0001193125-26-444455",
+        "filing_date": "2026-11-03",
+        "form": "10-Q",
+        "primary_document": "beam-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
+      },
+      "source_filing_date": "2026-11-03",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 213267000.0,
+        "quarterly_operating_cash_flow": -305357000.0,
+        "monthly_cash_burn": 101785666.67,
+        "cash_runway_months": 2.1,
+        "shares_current": 103495644.0,
+        "shares_prior": 101474944.0,
+        "share_growth_yoy_pct": 1.99,
+        "financing_pressure_level": "High",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+        ],
+        "metrics_as_of_date": "2026-10-27"
+      },
+      "scoring": {
+        "score": 6,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "cash_runway_lt_6m",
+            "label": "Cash Runway < 6 Months",
+            "raw_points": 15.0,
+            "recency_weight": 0.4,
+            "weighted_points": 6.0,
+            "filing_date": "2026-10-27",
+            "age_days": 33,
+            "source_url": null,
+            "explanation": "Estimated cash runway is 2.1 months (<6m threshold), weighted at 40% -> +6.0 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 6/100 (Low) driven primarily by: Cash Runway < 6 Months (+6.0)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
+      ],
+      "rank": 9
+    },
+    {
+      "ticker": "CVNA",
+      "cik": "0001690820",
+      "company_name": "Carvana Co.",
+      "sector": "Consumer Cyclical / Auto Retail",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Low",
+      "latest_sec_filing": {
+        "ticker": "CVNA",
+        "cik": "0001690820",
+        "accession_number": "0001690820-26-000067",
+        "filing_date": "2026-10-28",
+        "form": "10-Q",
+        "primary_document": "cvna-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000067/cvna-20260930.htm"
+      },
+      "source_filing_date": "2026-10-28",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000067/cvna-20260930.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 3049000000.0,
+        "quarterly_operating_cash_flow": 900000000.0,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": 0.0,
+        "shares_prior": 0.0,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Low",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
         ],
         "metrics_as_of_date": "2026-09-30"
       },
@@ -501,15 +1083,308 @@
         "suppressed_or_capped_notes": [],
         "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
       },
-      "data_freshness": "demo_fixture",
+      "data_freshness": "sec_edgar_live",
       "missing_data_warnings": [
         "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Real-time equity price feed not configured (null by design)."
+        "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
       ],
-      "rank": 5
+      "rank": 10
+    },
+    {
+      "ticker": "IONQ",
+      "cik": "0001814929",
+      "company_name": "IonQ Inc.",
+      "sector": "Technology / Quantum",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Unavailable",
+      "latest_sec_filing": null,
+      "source_filing_date": null,
+      "evidence_links": [],
+      "signals": [],
+      "financials": {
+        "cash_available": null,
+        "quarterly_operating_cash_flow": null,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": null,
+        "shares_prior": null,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Unavailable",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json",
+          "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
+        ],
+        "metrics_as_of_date": null
+      },
+      "scoring": {
+        "score": 0,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json",
+        "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
+      ],
+      "rank": 11
+    },
+    {
+      "ticker": "SMR",
+      "cik": "0001829864",
+      "company_name": "NuScale Power Corp.",
+      "sector": "Utilities / Nuclear SMR",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Low",
+      "latest_sec_filing": {
+        "ticker": "SMR",
+        "cik": "0001829864",
+        "accession_number": "0001829864-26-000156",
+        "filing_date": "2026-11-05",
+        "form": "10-Q",
+        "primary_document": "task-20260930.htm",
+        "primary_doc_description": "10-Q",
+        "items": "",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm"
+      },
+      "source_filing_date": "2026-11-05",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1829864/000182986426000156/task-20260930.htm"
+      ],
+      "signals": [],
+      "financials": {
+        "cash_available": 189690000.0,
+        "quarterly_operating_cash_flow": 120091000.0,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": null,
+        "shares_prior": null,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Low",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Common shares outstanding not found in XBRL facts.",
+          "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
+        ],
+        "metrics_as_of_date": "2026-09-30"
+      },
+      "scoring": {
+        "score": 0,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Common shares outstanding not found in XBRL facts.",
+        "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
+      ],
+      "rank": 12
+    },
+    {
+      "ticker": "SOUN",
+      "cik": "0001821747",
+      "company_name": "SoundHound AI Inc.",
+      "sector": "Technology / AI",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Unavailable",
+      "latest_sec_filing": null,
+      "source_filing_date": null,
+      "evidence_links": [],
+      "signals": [],
+      "financials": {
+        "cash_available": null,
+        "quarterly_operating_cash_flow": null,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": null,
+        "shares_prior": null,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Unavailable",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json",
+          "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
+        ],
+        "metrics_as_of_date": null
+      },
+      "scoring": {
+        "score": 0,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json",
+        "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
+      ],
+      "rank": 13
+    },
+    {
+      "ticker": "SPCE",
+      "cik": "0001815503",
+      "company_name": "Virgin Galactic Holdings Inc.",
+      "sector": "Industrials / Aerospace",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Unavailable",
+      "latest_sec_filing": null,
+      "source_filing_date": null,
+      "evidence_links": [],
+      "signals": [],
+      "financials": {
+        "cash_available": null,
+        "quarterly_operating_cash_flow": null,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": null,
+        "shares_prior": null,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Unavailable",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json",
+          "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
+        ],
+        "metrics_as_of_date": null
+      },
+      "scoring": {
+        "score": 0,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json",
+        "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
+      ],
+      "rank": 14
+    },
+    {
+      "ticker": "UPST",
+      "cik": "0001816274",
+      "company_name": "Upstart Holdings Inc.",
+      "sector": "Financials / Lending Tech",
+      "cohort": "curated_dilution_watch",
+      "current_share_price": null,
+      "dilution_risk_score": 0,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": null,
+      "financing_pressure_level": "Unavailable",
+      "latest_sec_filing": null,
+      "source_filing_date": null,
+      "evidence_links": [],
+      "signals": [],
+      "financials": {
+        "cash_available": null,
+        "quarterly_operating_cash_flow": null,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": null,
+        "shares_prior": null,
+        "share_growth_yoy_pct": null,
+        "financing_pressure_level": "Unavailable",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json",
+          "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+          "Comparable prior-year share count unavailable for YoY share growth calculation."
+        ],
+        "metrics_as_of_date": null
+      },
+      "scoring": {
+        "score": 0,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 0/100 (Low): no recent actionable dilution signals or liquidity thresholds triggered."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json",
+        "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
+        "Comparable prior-year share count unavailable for YoY share growth calculation."
+      ],
+      "rank": 15
     }
   ],
   "disclaimer": "Dilution Danger Index provides informational research based on public filings and financial data. Risk scores are heuristic screening indicators, not probabilities of future dilution or investment recommendations. Users should independently verify source documents and consult qualified professionals before making investment decisions."

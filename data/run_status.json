@@ -1,11 +1,14 @@
 {
   "status": "partial",
-  "last_update_utc": "2026-11-29T16:08:03Z",
-  "last_successful_update_utc": "2026-11-29T16:08:03Z",
-  "companies_processed": 5,
-  "companies_published": 5,
-  "errors": [],
-  "missing_data": [
-    "Executed in --demo mode; SEC live endpoints were not queried."
-  ]
+  "last_update_utc": "2026-11-29T22:41:43Z",
+  "last_successful_update_utc": "2026-11-29T22:41:43Z",
+  "companies_processed": 15,
+  "companies_published": 15,
+  "errors": [
+    "SOUN (0001821747) facts error: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json",
+    "IONQ (0001814929) facts error: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json",
+    "UPST (0001816274) facts error: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json",
+    "SPCE (0001815503) facts error: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json"
+  ],
+  "missing_data": []
 }
