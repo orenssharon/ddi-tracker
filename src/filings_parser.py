@@ -285,3 +285,34 @@ def classify_filing_text(
             )
 
     return signals
+
+def extract_offering_amount_usd(text: str) -> Optional[float]:
+    """Extract the largest stated USD offering/shelf/ATM dollar amount from filing text."""
+    if not text:
+        return None
+    clean = re.sub(r"<[^>]+>", " ", text)
+    clean = re.sub(r"&[#a-zA-Z0-9]+;", " ", clean)
+    clean = re.sub(r"\s+", " ", clean)
+
+    pattern = re.compile(
+        r"(?:up\s+to\s+|aggregate\s+(?:offering\s+)?price\s+of\s+(?:up\s+to\s+)?|maximum\s+aggregate\s+offering\s+price\s+of\s+)?"
+        r"\$\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]+)?|[0-9]+(?:\.[0-9]+)?)\s*(billion|million|thousand)?",
+        re.IGNORECASE,
+    )
+    multipliers = {
+        "billion": 1_000_000_000.0,
+        "million": 1_000_000.0,
+        "thousand": 1_000.0,
+    }
+    candidates = []
+    for match in pattern.finditer(clean):
+        raw_num = match.group(1).replace(",", "")
+        unit = (match.group(2) or "").lower()
+        try:
+            val = float(raw_num) * multipliers.get(unit, 1.0)
+        except ValueError:
+            continue
+        if 250_000.0 <= val <= 50_000_000_000.0:
+            candidates.append(val)
+
+    return max(candidates) if candidates else None
