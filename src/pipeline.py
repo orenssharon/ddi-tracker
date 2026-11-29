@@ -125,6 +125,19 @@ def _build_demo_records(as_of_date_str: str) -> List[Dict[str, Any]]:
     return built
 
 
+def _resolve_cik_from_tickers(client: SecEdgarClient, ticker: str, fallback_cik: str) -> str:
+    """Resolve CIK from SEC company_tickers.json if needed while falling back to configured CIK."""
+    t_res = client.fetch_company_tickers()
+    if t_res.ok and isinstance(t_res.data, dict):
+        target = ticker.strip().upper()
+        for _, item in t_res.data.items():
+            if isinstance(item, dict) and str(item.get("ticker", "")).strip().upper() == target:
+                raw_cik = item.get("cik_str")
+                if raw_cik is not None:
+                    return client.normalize_cik(raw_cik)
+    return fallback_cik
+
+
 def run_pipeline(
     repo_root: Path,
     demo: bool = False,
@@ -153,6 +166,7 @@ def run_pipeline(
             previous_payload = None
 
     errors: List[str] = []
+    warnings_log: List[str] = []
     missing_data_notes: List[str] = []
     companies_rows: List[Dict[str, Any]] = []
     processed_count = 0
@@ -180,28 +194,47 @@ def run_pipeline(
             if t_res.ok and isinstance(t_res.data, dict):
                 universe = expand_universe_from_sec_tickers(universe, t_res.data, target_size=expand_to)
             else:
-                errors.append(f"Universe expansion failed: {t_res.error}")
+                warnings_log.append(f"Universe expansion skipped: {t_res.error}")
 
         if limit:
             universe = universe[:limit]
 
         for entry in universe:
             processed_count += 1
-            sub_res = client.fetch_submissions(entry.cik)
-            facts_res = client.fetch_company_facts(entry.cik)
+            cik_to_use = client.normalize_cik(entry.cik)
+            sub_res = client.fetch_submissions(cik_to_use)
 
-            if not sub_res.ok or not isinstance(sub_res.data, dict):
-                errors.append(f"{entry.ticker} ({entry.cik}) submissions error: {sub_res.error}")
-                continue
+            # If submissions returns 404, try resolving CIK dynamically once via SEC company_tickers.json
+            if not sub_res.ok and sub_res.status_code == 404:
+                resolved_cik = _resolve_cik_from_tickers(client, entry.ticker, cik_to_use)
+                if resolved_cik != cik_to_use:
+                    cik_to_use = resolved_cik
+                    sub_res = client.fetch_submissions(cik_to_use)
 
-            recent_filings = extract_recent_filings_from_submissions(sub_res.data, entry.cik, entry.ticker, max_filings=10)
+            facts_res = client.fetch_company_facts(cik_to_use)
+
+            recent_filings: List[dict] = []
+            if sub_res.ok and isinstance(sub_res.data, dict):
+                recent_filings = extract_recent_filings_from_submissions(
+                    sub_res.data, cik_to_use, entry.ticker, max_filings=10
+                )
+            else:
+                msg = f"{entry.ticker} ({cik_to_use}) submissions unavailable: {sub_res.error}"
+                if sub_res.status_code == 404:
+                    warnings_log.append(msg)
+                else:
+                    errors.append(msg)
+
             latest_filing = recent_filings[0] if recent_filings else None
             sigs: List[DetectedSignal] = []
 
-            if latest_filing:
+            if latest_filing and latest_filing.get("source_url"):
                 doc_res = client.get_text(latest_filing["source_url"])
-                snippet_text = (doc_res.data[:120000] if doc_res.ok and isinstance(doc_res.data, str)
-                                else f"{latest_filing.get('form', '')} {latest_filing.get('primary_doc_description', '')} {latest_filing.get('items', '')}")
+                snippet_text = (
+                    doc_res.data[:120000]
+                    if doc_res.ok and isinstance(doc_res.data, str)
+                    else f"{latest_filing.get('form', '')} {latest_filing.get('primary_doc_description', '')} {latest_filing.get('items', '')}"
+                )
                 sigs = classify_filing_text(
                     text=snippet_text,
                     form=latest_filing["form"],
@@ -214,15 +247,19 @@ def run_pipeline(
             if facts_res.ok and isinstance(facts_res.data, dict):
                 facts_obj = extract_company_facts(facts_res.data)
             else:
-                facts_obj = CompanyFinancialFacts(warnings=[f"Company facts unavailable: {facts_res.error}"])
-                errors.append(f"{entry.ticker} ({entry.cik}) facts error: {facts_res.error}")
+                note = f"XBRL companyfacts unavailable ({facts_res.error or 'HTTP error'}); financial ratios marked N/A."
+                facts_obj = CompanyFinancialFacts(warnings=[note])
+                if facts_res.status_code == 404:
+                    warnings_log.append(f"{entry.ticker} ({cik_to_use}): {note}")
+                else:
+                    errors.append(f"{entry.ticker} ({cik_to_use}): {note}")
 
             fin_res = analyze_financials(facts_obj, sigs)
             score_res = score_company(sigs, fin_res, as_of_dt)
 
             companies_rows.append({
                 "ticker": entry.ticker,
-                "cik": entry.cik,
+                "cik": cik_to_use,
                 "company_name": entry.company_name,
                 "sector": entry.sector,
                 "cohort": entry.cohort,
@@ -234,7 +271,7 @@ def run_pipeline(
                 "financing_pressure_level": fin_res.financing_pressure_level,
                 "latest_sec_filing": latest_filing,
                 "source_filing_date": latest_filing["filing_date"] if latest_filing else None,
-                "evidence_links": [latest_filing["source_url"]] if latest_filing else [],
+                "evidence_links": [latest_filing["source_url"]] if latest_filing and latest_filing.get("source_url") else [],
                 "signals": [s.to_dict() for s in sigs],
                 "_signal_objs": sigs,
                 "financials": fin_res.to_dict(),
@@ -253,6 +290,7 @@ def run_pipeline(
                 "last_successful_dataset_utc": previous_payload.get("generated_at_utc"),
                 "companies_processed": processed_count,
                 "errors": errors,
+                "warnings": warnings_log,
                 "missing_data": missing_data_notes,
             }
             run_status_path.write_text(json.dumps(prev_status, indent=2), encoding="utf-8")
@@ -337,6 +375,7 @@ def run_pipeline(
         "companies_processed": processed_count,
         "companies_published": len(companies_rows),
         "errors": errors,
+        "warnings": warnings_log,
         "missing_data": missing_data_notes,
     }
     run_status_path.write_text(json.dumps(run_status, indent=2, ensure_ascii=False), encoding="utf-8")
