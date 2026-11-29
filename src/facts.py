@@ -3,7 +3,10 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import date
 from typing import Dict, List, Optional
+
+STANDARD_FORMS = {"10-Q", "10-K", "20-F", "6-K"}
 
 
 @dataclass
@@ -14,6 +17,8 @@ class FactObservation:
     form: str
     unit: str
     tag: str
+    start_date: Optional[str] = None
+    period_days: Optional[int] = None
 
 
 @dataclass
@@ -31,6 +36,26 @@ class CompanyFinancialFacts:
             self.warnings = []
 
 
+def _parse_iso_date(raw_dt: Optional[str]) -> Optional[date]:
+    if not raw_dt:
+        return None
+    cleaned = str(raw_dt).strip()[:10]
+    if len(cleaned) != 10:
+        return None
+    try:
+        return date.fromisoformat(cleaned)
+    except ValueError:
+        return None
+
+
+def _compute_period_days(start_dt: Optional[str], end_dt: Optional[str]) -> Optional[int]:
+    d_start = _parse_iso_date(start_dt)
+    d_end = _parse_iso_date(end_dt)
+    if d_start and d_end and d_end >= d_start:
+        return (d_end - d_start).days
+    return None
+
+
 def _extract_observations(
     companyfacts: dict,
     taxonomy: str,
@@ -38,11 +63,11 @@ def _extract_observations(
     preferred_units: List[str],
     forms_allowlist: Optional[set[str]] = None,
 ) -> List[FactObservation]:
-    us_gaap = (companyfacts or {}).get("facts", {}).get(taxonomy, {})
+    taxonomy_facts = (companyfacts or {}).get("facts", {}).get(taxonomy, {})
     obs_list: List[FactObservation] = []
 
     for tag in tags:
-        tag_obj = us_gaap.get(tag)
+        tag_obj = taxonomy_facts.get(tag)
         if not isinstance(tag_obj, dict):
             continue
         units_map = tag_obj.get("units", {})
@@ -54,6 +79,7 @@ def _extract_observations(
                 if not isinstance(rec, dict):
                     continue
                 val = rec.get("val")
+                start_dt = str(rec.get("start") or "").strip() or None
                 end_dt = str(rec.get("end") or "").strip()
                 filed_dt = str(rec.get("filed") or "").strip()
                 form = str(rec.get("form") or "").strip().upper()
@@ -73,6 +99,8 @@ def _extract_observations(
                         form=form,
                         unit=unit,
                         tag=f"{taxonomy}:{tag}",
+                        start_date=start_dt,
+                        period_days=_compute_period_days(start_dt, end_dt),
                     )
                 )
         if obs_list:
@@ -80,6 +108,34 @@ def _extract_observations(
 
     obs_list.sort(key=lambda o: (o.end_date, o.filed_date), reverse=True)
     return obs_list
+
+
+def _select_best_ocf(
+    ocf_obs: List[FactObservation],
+    warnings: List[str],
+) -> Optional[FactObservation]:
+    if not ocf_obs:
+        warnings.append("Operating cash flow not found in standard us-gaap XBRL tags.")
+        return None
+
+    # Prefer standalone quarterly flow periods (~60 to 105 days) over YTD/annual cumulative spans.
+    quarterly_obs = [
+        o for o in ocf_obs
+        if o.period_days is not None and 60 <= o.period_days <= 105
+    ]
+    if quarterly_obs:
+        return quarterly_obs[0]
+
+    fallback = ocf_obs[0]
+    if fallback.period_days is not None:
+        warnings.append(
+            f"Standalone quarterly OCF (~90d) not found; using {fallback.period_days}-day period ({fallback.start_date} to {fallback.end_date}) as fallback."
+        )
+    else:
+        warnings.append(
+            f"OCF period duration unavailable for {fallback.end_date}; verify whether value is quarterly or cumulative."
+        )
+    return fallback
 
 
 def extract_company_facts(companyfacts: Optional[dict]) -> CompanyFinancialFacts:
@@ -94,26 +150,36 @@ def extract_company_facts(companyfacts: Optional[dict]) -> CompanyFinancialFacts
         "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
         "CashAndCashEquivalentsAtCarryingValueIncludingDisposedGroup",
     ]
-    cash_obs = _extract_observations(companyfacts, "us-gaap", cash_tags, ["USD"], {"10-Q", "10-K"})
+    cash_obs = _extract_observations(companyfacts, "us-gaap", cash_tags, ["USD"], STANDARD_FORMS)
     cash_latest = cash_obs[0] if cash_obs else None
     if not cash_latest:
         warnings.append("Cash and cash equivalents not found in standard us-gaap XBRL tags.")
 
     ocf_obs = _extract_observations(
-        companyfacts, "us-gaap", ["NetCashProvidedByUsedInOperatingActivities"], ["USD"], {"10-Q", "10-K"}
+        companyfacts,
+        "us-gaap",
+        ["NetCashProvidedByUsedInOperatingActivities"],
+        ["USD"],
+        STANDARD_FORMS,
     )
-    ocf_latest = ocf_obs[0] if ocf_obs else None
-    if not ocf_latest:
-        warnings.append("Operating cash flow not found in standard us-gaap XBRL tags.")
+    ocf_selected = _select_best_ocf(ocf_obs, warnings)
 
-    liab_obs = _extract_observations(companyfacts, "us-gaap", ["LiabilitiesCurrent"], ["USD"], {"10-Q", "10-K"})
-    debt_obs = _extract_observations(companyfacts, "us-gaap", ["LongTermDebtNoncurrent", "LongTermDebt"], ["USD"], {"10-Q", "10-K"})
+    liab_obs = _extract_observations(
+        companyfacts, "us-gaap", ["LiabilitiesCurrent"], ["USD"], STANDARD_FORMS
+    )
+    debt_obs = _extract_observations(
+        companyfacts,
+        "us-gaap",
+        ["LongTermDebtNoncurrent", "LongTermDebt"],
+        ["USD"],
+        STANDARD_FORMS,
+    )
 
     dei_shares = _extract_observations(
-        companyfacts, "dei", ["EntityCommonStockSharesOutstanding"], ["shares"], {"10-Q", "10-K"}
+        companyfacts, "dei", ["EntityCommonStockSharesOutstanding"], ["shares"], STANDARD_FORMS
     )
     gaap_shares = _extract_observations(
-        companyfacts, "us-gaap", ["CommonStockSharesOutstanding"], ["shares"], {"10-Q", "10-K"}
+        companyfacts, "us-gaap", ["CommonStockSharesOutstanding"], ["shares"], STANDARD_FORMS
     )
     share_obs = dei_shares or gaap_shares
     by_end_date: Dict[str, FactObservation] = {}
@@ -125,9 +191,17 @@ def extract_company_facts(companyfacts: Optional[dict]) -> CompanyFinancialFacts
     shares_curr = unique_shares[0] if len(unique_shares) >= 1 else None
     shares_prior = None
     if shares_curr and len(unique_shares) >= 2:
-        curr_year = int(shares_curr.end_date[:4]) if len(shares_curr.end_date) >= 4 and shares_curr.end_date[:4].isdigit() else None
+        curr_year = (
+            int(shares_curr.end_date[:4])
+            if len(shares_curr.end_date) >= 4 and shares_curr.end_date[:4].isdigit()
+            else None
+        )
         for cand in unique_shares[1:]:
-            cand_year = int(cand.end_date[:4]) if len(cand.end_date) >= 4 and cand.end_date[:4].isdigit() else None
+            cand_year = (
+                int(cand.end_date[:4])
+                if len(cand.end_date) >= 4 and cand.end_date[:4].isdigit()
+                else None
+            )
             if curr_year and cand_year and (curr_year - cand_year) >= 1:
                 shares_prior = cand
                 break
@@ -139,7 +213,7 @@ def extract_company_facts(companyfacts: Optional[dict]) -> CompanyFinancialFacts
 
     return CompanyFinancialFacts(
         cash_and_equivalents=cash_latest,
-        operating_cash_flow_quarterly=ocf_latest,
+        operating_cash_flow_quarterly=ocf_selected,
         shares_outstanding_current=shares_curr,
         shares_outstanding_prior_yoy=shares_prior,
         current_liabilities=liab_obs[0] if liab_obs else None,
