@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-11-29T15:12:20Z",
+  "generated_at_utc": "2026-11-29T16:08:03Z",
   "data_as_of_date": "2026-11-29",
   "pipeline_status": "partial",
   "is_stale": false,
@@ -11,80 +11,15 @@
     "companies_monitored": 5,
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
-    "new_signals_today": 4,
-    "last_successful_update_utc": "2026-11-29T15:12:20Z"
+    "new_signals_today": 0,
+    "last_successful_update_utc": "2026-11-29T16:08:03Z"
   },
   "what_changed_today": {
-    "has_previous_snapshot": false,
-    "new_filings": [
-      {
-        "ticker": "PLUG",
-        "company_name": "Plug Power Inc.",
-        "form": "424B5",
-        "filing_date": "2026-11-24",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691"
-      },
-      {
-        "ticker": "IONQ",
-        "company_name": "IonQ Inc.",
-        "form": "8-K",
-        "filing_date": "2026-11-15",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001814929"
-      },
-      {
-        "ticker": "SOUN",
-        "company_name": "SoundHound AI Inc.",
-        "form": "S-3",
-        "filing_date": "2026-11-20",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001821747"
-      },
-      {
-        "ticker": "NVAX",
-        "company_name": "Novavax Inc.",
-        "form": "8-K",
-        "filing_date": "2026-11-18",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001000694"
-      },
-      {
-        "ticker": "CRSP",
-        "company_name": "CRISPR Therapeutics AG",
-        "form": "10-Q",
-        "filing_date": "2026-11-05",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001674416"
-      }
-    ],
+    "has_previous_snapshot": true,
+    "new_filings": [],
     "increased_scores": [],
     "reduced_scores": [],
-    "newly_detected_signals": [
-      {
-        "ticker": "PLUG",
-        "signal_label": "Prospectus Supplement (424B5)",
-        "status": "active",
-        "filing_date": "2026-11-24",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691"
-      },
-      {
-        "ticker": "PLUG",
-        "signal_label": "ATM Offering / Equity Distribution",
-        "status": "active",
-        "filing_date": "2026-11-24",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001093691"
-      },
-      {
-        "ticker": "IONQ",
-        "signal_label": "Securities Purchase / PIPE / Direct Offering",
-        "status": "announced",
-        "filing_date": "2026-11-15",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001814929"
-      },
-      {
-        "ticker": "SOUN",
-        "signal_label": "Shelf Registration (S-3 / F-3)",
-        "status": "proposed",
-        "filing_date": "2026-11-20",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001821747"
-      }
-    ],
+    "newly_detected_signals": [],
     "removed_or_expired_signals": []
   },
   "companies": [
