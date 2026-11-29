@@ -2,9 +2,9 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-11-29T22:51:44Z",
+  "generated_at_utc": "2026-11-29T22:57:55Z",
   "data_as_of_date": "2026-11-29",
-  "pipeline_status": "partial",
+  "pipeline_status": "success",
   "is_stale": false,
   "staleness_message": "Dataset refreshed 0 day(s) ago.",
   "kpis": {
@@ -12,49 +12,13 @@
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
     "new_signals_today": 0,
-    "last_successful_update_utc": "2026-11-29T22:51:44Z"
+    "last_successful_update_utc": "2026-11-29T22:57:55Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
     "new_filings": [],
     "increased_scores": [],
-    "reduced_scores": [
-      {
-        "ticker": "OPEN",
-        "company_name": "Opendoor Technologies Inc.",
-        "previous_score": 71,
-        "current_score": 69,
-        "delta": -2
-      },
-      {
-        "ticker": "JOBY",
-        "company_name": "Joby Aviation Inc.",
-        "previous_score": 20,
-        "current_score": 15,
-        "delta": -5
-      },
-      {
-        "ticker": "ACHR",
-        "company_name": "Archer Aviation Inc.",
-        "previous_score": 20,
-        "current_score": 9,
-        "delta": -11
-      },
-      {
-        "ticker": "RIVN",
-        "company_name": "Rivian Automotive Inc.",
-        "previous_score": 11,
-        "current_score": 5,
-        "delta": -6
-      },
-      {
-        "ticker": "NVAX",
-        "company_name": "Novavax Inc.",
-        "previous_score": 11,
-        "current_score": 0,
-        "delta": -11
-      }
-    ],
+    "reduced_scores": [],
     "newly_detected_signals": [],
     "removed_or_expired_signals": []
   },
@@ -895,7 +859,7 @@
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json",
+          "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json); financial ratios marked N/A.",
           "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
           "Comparable prior-year share count unavailable for YoY share growth calculation."
         ],
@@ -915,7 +879,7 @@
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json",
+        "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001814929.json); financial ratios marked N/A.",
         "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
         "Comparable prior-year share count unavailable for YoY share growth calculation."
       ],
@@ -1081,7 +1045,7 @@
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json",
+          "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json); financial ratios marked N/A.",
           "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
           "Comparable prior-year share count unavailable for YoY share growth calculation."
         ],
@@ -1101,7 +1065,7 @@
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json",
+        "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001821747.json); financial ratios marked N/A.",
         "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
         "Comparable prior-year share count unavailable for YoY share growth calculation."
       ],
@@ -1137,7 +1101,7 @@
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json",
+          "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json); financial ratios marked N/A.",
           "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
           "Comparable prior-year share count unavailable for YoY share growth calculation."
         ],
@@ -1157,7 +1121,7 @@
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json",
+        "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001815503.json); financial ratios marked N/A.",
         "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
         "Comparable prior-year share count unavailable for YoY share growth calculation."
       ],
@@ -1193,7 +1157,7 @@
           "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
           "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
           "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-          "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json",
+          "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json); financial ratios marked N/A.",
           "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
           "Comparable prior-year share count unavailable for YoY share growth calculation."
         ],
@@ -1213,7 +1177,7 @@
         "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Company facts unavailable: HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json",
+        "XBRL companyfacts unavailable (HTTP 404 non-retriable error on https://data.sec.gov/api/xbrl/companyfacts/CIK0001816274.json); financial ratios marked N/A.",
         "Operating cash flow unavailable; monthly burn and cash runway are not estimated.",
         "Comparable prior-year share count unavailable for YoY share growth calculation."
       ],
