@@ -13,7 +13,12 @@ from typing import Any, Dict, List, Optional
 from src.build_universe import UniverseEntry, expand_universe_from_sec_tickers, load_universe_csv
 from src.data_validator import check_staleness, compute_what_changed, validate_payload_schema
 from src.facts import CompanyFinancialFacts, FactObservation, extract_company_facts
-from src.filings_parser import DetectedSignal, classify_filing_text, extract_recent_filings_from_submissions
+from src.filings_parser import (
+    DetectedSignal,
+    classify_filing_text,
+    extract_offering_amount_usd,
+    extract_recent_filings_from_submissions,
+)
 from src.financial_analysis import analyze_financials
 from src.historical_tracker import append_signals_to_history, evaluate_matured_horizons
 from src.market_data import fetch_latest_prices
@@ -101,6 +106,7 @@ def _build_demo_records(as_of_date_str: str) -> List[Dict[str, Any]]:
         )
         fin = analyze_financials(facts, sigs)
         sc = score_company(sigs, fin, as_of_dt)
+        offering_usd = extract_offering_amount_usd(item["text"]) if sigs else None
         built.append({
             "ticker": entry.ticker,
             "cik": entry.cik,
@@ -108,6 +114,9 @@ def _build_demo_records(as_of_date_str: str) -> List[Dict[str, Any]]:
             "sector": entry.sector,
             "cohort": entry.cohort,
             "current_share_price": None,
+            "market_cap_usd": None,
+            "offering_amount_usd": offering_usd,
+            "offering_pct_of_market_cap": None,
             "dilution_risk_score": sc.score,
             "risk_category": sc.risk_category,
             "cash_runway_months": fin.cash_runway_months,
@@ -229,6 +238,7 @@ def run_pipeline(
 
             latest_filing = recent_filings[0] if recent_filings else None
             sigs: List[DetectedSignal] = []
+            offering_amount_usd: Optional[float] = None
 
             if latest_filing and latest_filing.get("source_url"):
                 doc_res = client.get_text(latest_filing["source_url"])
@@ -245,6 +255,8 @@ def run_pipeline(
                     source_url=latest_filing["source_url"],
                     ticker=entry.ticker,
                 )
+                if sigs:
+                    offering_amount_usd = extract_offering_amount_usd(snippet_text)
 
             if facts_res.ok and isinstance(facts_res.data, dict):
                 facts_obj = extract_company_facts(facts_res.data)
@@ -260,6 +272,15 @@ def run_pipeline(
             score_res = score_company(sigs, fin_res, as_of_dt)
 
             share_price = prices_by_ticker.get(entry.ticker.strip().upper())
+            shares_curr = fin_res.shares_current
+            market_cap_usd: Optional[float] = None
+            if share_price is not None and share_price > 0 and shares_curr is not None and shares_curr > 0:
+                market_cap_usd = round(share_price * shares_curr, 2)
+
+            offering_pct_mcap: Optional[float] = None
+            if offering_amount_usd is not None and market_cap_usd is not None and market_cap_usd > 0:
+                offering_pct_mcap = round((offering_amount_usd / market_cap_usd) * 100.0, 2)
+
             row_warnings = list(fin_res.limitations)
             if share_price is None:
                 row_warnings.append("Daily share price unavailable from equity market feed.")
@@ -271,6 +292,9 @@ def run_pipeline(
                 "sector": entry.sector,
                 "cohort": entry.cohort,
                 "current_share_price": share_price,
+                "market_cap_usd": market_cap_usd,
+                "offering_amount_usd": offering_amount_usd,
+                "offering_pct_of_market_cap": offering_pct_mcap,
                 "dilution_risk_score": score_res.score,
                 "risk_category": score_res.risk_category,
                 "cash_runway_months": fin_res.cash_runway_months,
@@ -282,7 +306,7 @@ def run_pipeline(
                 "signals": [s.to_dict() for s in sigs],
                 "_signal_objs": sigs,
                 "financials": fin_res.to_dict(),
-                "scoring": score_res.to_dict(),
+                "scoring": sc_res.to_dict() if hasattr(sc_res, "to_dict") else score_res.to_dict(),
                 "data_freshness": "sec_edgar_live",
                 "missing_data_warnings": row_warnings,
             })
