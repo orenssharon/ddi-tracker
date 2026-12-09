@@ -2,8 +2,8 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-12-08T22:27:05Z",
-  "data_as_of_date": "2026-12-08",
+  "generated_at_utc": "2026-12-09T07:46:30Z",
+  "data_as_of_date": "2026-12-09",
   "pipeline_status": "success",
   "is_stale": false,
   "staleness_message": "Dataset refreshed 0 day(s) ago.",
@@ -12,33 +12,11 @@
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
     "new_signals_today": 0,
-    "last_successful_update_utc": "2026-12-08T22:27:05Z"
+    "last_successful_update_utc": "2026-12-09T07:46:30Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [
-      {
-        "ticker": "LCID",
-        "company_name": "Lucid Group Inc.",
-        "form": "8-K",
-        "filing_date": "2026-12-08",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026077925/lcid-20261204.htm"
-      },
-      {
-        "ticker": "AEP",
-        "company_name": "AMERICAN ELECTRIC POWER CO INC",
-        "form": "8-K",
-        "filing_date": "2026-12-08",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/aep-20261208.htm"
-      },
-      {
-        "ticker": "AMD",
-        "company_name": "ADVANCED MICRO DEVICES INC",
-        "form": "8-K",
-        "filing_date": "2026-12-08",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
-      }
-    ],
+    "new_filings": [],
     "increased_scores": [],
     "reduced_scores": [],
     "newly_detected_signals": [],
@@ -174,9 +152,9 @@
             "recency_weight": 0.75,
             "weighted_points": 18.9,
             "filing_date": "2026-11-27",
-            "age_days": 11,
+            "age_days": 12,
             "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-            "explanation": "424B5 filing indicates a prospectus supplement tied to a specific offering or ATM takedown. Base=28 pts, age=11d (weight 75%), confidence=0.90 -> +18.9 pts."
+            "explanation": "424B5 filing indicates a prospectus supplement tied to a specific offering or ATM takedown. Base=28 pts, age=12d (weight 75%), confidence=0.90 -> +18.9 pts."
           },
           {
             "factor_key": "atm_program",
@@ -185,9 +163,9 @@
             "recency_weight": 0.75,
             "weighted_points": 16.88,
             "filing_date": "2026-11-27",
-            "age_days": 11,
+            "age_days": 12,
             "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-            "explanation": "Context indicates an active or newly entered financing/offering agreement. Base=25 pts, age=11d (weight 75%), confidence=0.90 -> +16.9 pts."
+            "explanation": "Context indicates an active or newly entered financing/offering agreement. Base=25 pts, age=12d (weight 75%), confidence=0.90 -> +16.9 pts."
           },
           {
             "factor_key": "convertible_securities",
@@ -196,9 +174,9 @@
             "recency_weight": 0.75,
             "weighted_points": 6.83,
             "filing_date": "2026-11-27",
-            "age_days": 11,
+            "age_days": 12,
             "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=14 pts, age=11d (weight 75%), confidence=0.55 -> +6.8 pts."
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=14 pts, age=12d (weight 75%), confidence=0.55 -> +6.8 pts."
           },
           {
             "factor_key": "share_issuance_notice",
@@ -207,9 +185,9 @@
             "recency_weight": 0.75,
             "weighted_points": 4.88,
             "filing_date": "2026-11-27",
-            "age_days": 11,
+            "age_days": 12,
             "source_url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/ny20086551x1_424b5.htm",
-            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=10 pts, age=11d (weight 75%), confidence=0.55 -> +4.9 pts."
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=10 pts, age=12d (weight 75%), confidence=0.55 -> +4.9 pts."
           },
           {
             "factor_key": "share_growth_gt_5pct",
@@ -218,7 +196,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-10-29",
-            "age_days": 40,
+            "age_days": 41,
             "source_url": null,
             "explanation": "Reported share count rose 20.4% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           },
@@ -229,7 +207,7 @@
             "recency_weight": 0.4,
             "weighted_points": 3.2,
             "filing_date": "2026-10-29",
-            "age_days": 40,
+            "age_days": 41,
             "source_url": null,
             "explanation": "Estimated cash runway is 11.1 months (<12m threshold), weighted at 40% -> +3.2 pts."
           }
@@ -306,7 +284,7 @@
             "recency_weight": 0.4,
             "weighted_points": 6.0,
             "filing_date": "2026-11-03",
-            "age_days": 35,
+            "age_days": 36,
             "source_url": null,
             "explanation": "Estimated cash runway is 2.4 months (<6m threshold), weighted at 40% -> +6.0 pts."
           },
@@ -317,7 +295,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-11-03",
-            "age_days": 35,
+            "age_days": 36,
             "source_url": null,
             "explanation": "Reported share count rose 22.2% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
@@ -394,7 +372,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-11-02",
-            "age_days": 36,
+            "age_days": 37,
             "source_url": null,
             "explanation": "Reported share count rose 11.5% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           },
@@ -405,7 +383,7 @@
             "recency_weight": 0.4,
             "weighted_points": 3.2,
             "filing_date": "2026-11-02",
-            "age_days": 36,
+            "age_days": 37,
             "source_url": null,
             "explanation": "Estimated cash runway is 10.8 months (<12m threshold), weighted at 40% -> +3.2 pts."
           }
@@ -501,9 +479,9 @@
             "recency_weight": 0.75,
             "weighted_points": 7.31,
             "filing_date": "2026-11-17",
-            "age_days": 21,
+            "age_days": 22,
             "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926129066/tm2629863d1_8k.htm",
-            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=15 pts, age=21d (weight 75%), confidence=0.55 -> +7.3 pts."
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=15 pts, age=22d (weight 75%), confidence=0.55 -> +7.3 pts."
           }
         ],
         "suppressed_or_capped_notes": [],
@@ -525,8 +503,8 @@
       "company_name": "AMERICAN VANGUARD CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 0.7458,
-      "market_cap_usd": 22040686.32,
+      "current_share_price": 0.75,
+      "market_cap_usd": 22164809.25,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 6,
@@ -579,7 +557,7 @@
             "recency_weight": 0.4,
             "weighted_points": 6.0,
             "filing_date": "2026-11-04",
-            "age_days": 34,
+            "age_days": 35,
             "source_url": null,
             "explanation": "Estimated cash runway is 1.0 months (<6m threshold), weighted at 40% -> +6.0 pts."
           }
@@ -656,7 +634,7 @@
             "recency_weight": 0.4,
             "weighted_points": 6.0,
             "filing_date": "2026-10-27",
-            "age_days": 42,
+            "age_days": 43,
             "source_url": null,
             "explanation": "Estimated cash runway is 5.0 months (<6m threshold), weighted at 40% -> +6.0 pts."
           }
@@ -733,7 +711,7 @@
             "recency_weight": 0.4,
             "weighted_points": 6.0,
             "filing_date": "2026-10-30",
-            "age_days": 39,
+            "age_days": 40,
             "source_url": null,
             "explanation": "Estimated cash runway is 5.3 months (<6m threshold), weighted at 40% -> +6.0 pts."
           }
@@ -810,7 +788,7 @@
             "recency_weight": 0.4,
             "weighted_points": 6.0,
             "filing_date": "2026-11-04",
-            "age_days": 34,
+            "age_days": 35,
             "source_url": null,
             "explanation": "Estimated cash runway is 2.7 months (<6m threshold), weighted at 40% -> +6.0 pts."
           }
@@ -887,7 +865,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-11-04",
-            "age_days": 34,
+            "age_days": 35,
             "source_url": null,
             "explanation": "Reported share count rose 20.1% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
@@ -964,7 +942,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-11-04",
-            "age_days": 34,
+            "age_days": 35,
             "source_url": null,
             "explanation": "Reported share count rose 64.5% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
@@ -1041,7 +1019,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-09-30",
-            "age_days": 69,
+            "age_days": 70,
             "source_url": null,
             "explanation": "Reported share count rose 17.7% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
@@ -1119,7 +1097,7 @@
             "recency_weight": 0.4,
             "weighted_points": 4.8,
             "filing_date": "2026-11-04",
-            "age_days": 34,
+            "age_days": 35,
             "source_url": null,
             "explanation": "Reported share count rose 58.0% YoY (>5% threshold); weighted at 40% -> +4.8 pts."
           }
@@ -1197,7 +1175,7 @@
             "recency_weight": 0.4,
             "weighted_points": 3.2,
             "filing_date": "2026-11-01",
-            "age_days": 37,
+            "age_days": 38,
             "source_url": null,
             "explanation": "Estimated cash runway is 10.7 months (<12m threshold), weighted at 40% -> +3.2 pts."
           }
@@ -1559,8 +1537,8 @@
       "company_name": "AGNICO EAGLE MINES LTD",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 0.34,
-      "market_cap_usd": 58482241.62,
+      "current_share_price": 0.363,
+      "market_cap_usd": 62438393.26,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1827,7 +1805,7 @@
       "company_name": "AKZO NOBEL NV",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 72.85,
+      "current_share_price": 73.06,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -1902,7 +1880,7 @@
       "company_name": "AKZO NOBEL NV",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 24.24,
+      "current_share_price": 24.23,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
