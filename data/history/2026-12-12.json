@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-12-12T04:18:07Z",
+  "generated_at_utc": "2026-12-12T12:23:08Z",
   "data_as_of_date": "2026-12-12",
   "pipeline_status": "success",
   "is_stale": false,
@@ -11,74 +11,15 @@
     "companies_monitored": 50,
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
-    "new_signals_today": 1,
-    "last_successful_update_utc": "2026-12-12T04:18:07Z"
+    "new_signals_today": 0,
+    "last_successful_update_utc": "2026-12-12T12:23:08Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [
-      {
-        "ticker": "ACHR",
-        "company_name": "Archer Aviation Inc.",
-        "form": "8-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926136573/tm2631338d3_8k.htm"
-      },
-      {
-        "ticker": "JOBY",
-        "company_name": "Joby Aviation Inc.",
-        "form": "8-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000549/joby-20261208.htm"
-      },
-      {
-        "ticker": "AVD",
-        "company_name": "AMERICAN VANGUARD CORP",
-        "form": "8-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/5981/000119312526494044/d265566d8k.htm"
-      },
-      {
-        "ticker": "SWKS",
-        "company_name": "SKYWORKS SOLUTIONS, INC.",
-        "form": "8-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000061/swks-20261210.htm"
-      },
-      {
-        "ticker": "AMAT",
-        "company_name": "APPLIED MATERIALS INC /DE",
-        "form": "10-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
-      },
-      {
-        "ticker": "AXR",
-        "company_name": "AMREP CORP.",
-        "form": "8-K",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_8k.htm"
-      }
-    ],
-    "increased_scores": [
-      {
-        "ticker": "ACHR",
-        "company_name": "Archer Aviation Inc.",
-        "previous_score": 5,
-        "current_score": 11,
-        "delta": 6
-      }
-    ],
+    "new_filings": [],
+    "increased_scores": [],
     "reduced_scores": [],
-    "newly_detected_signals": [
-      {
-        "ticker": "ACHR",
-        "signal_label": "Share Issuance / Dilution Notice",
-        "status": "unclear",
-        "filing_date": "2026-12-11",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926136573/tm2631338d3_8k.htm"
-      }
-    ],
+    "newly_detected_signals": [],
     "removed_or_expired_signals": []
   },
   "companies": [
