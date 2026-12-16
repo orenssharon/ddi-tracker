@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-12-16T05:04:43Z",
+  "generated_at_utc": "2026-12-16T10:14:11Z",
   "data_as_of_date": "2026-12-16",
   "pipeline_status": "success",
   "is_stale": false,
@@ -12,19 +12,11 @@
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
     "new_signals_today": 0,
-    "last_successful_update_utc": "2026-12-16T05:04:43Z"
+    "last_successful_update_utc": "2026-12-16T10:14:11Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [
-      {
-        "ticker": "AXP",
-        "company_name": "AMERICAN EXPRESS CO",
-        "form": "8-K",
-        "filing_date": "2026-12-15",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm"
-      }
-    ],
+    "new_filings": [],
     "increased_scores": [],
     "reduced_scores": [],
     "newly_detected_signals": [],
@@ -3375,8 +3367,8 @@
       "company_name": "U-Haul Holding Co /NV/",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 48.4,
-      "market_cap_usd": 949016939.2,
+      "current_share_price": 45.81,
+      "market_cap_usd": 898232768.28,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
