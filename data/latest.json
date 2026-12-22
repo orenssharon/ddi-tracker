@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-12-22T03:59:34Z",
+  "generated_at_utc": "2026-12-22T18:00:04Z",
   "data_as_of_date": "2026-12-22",
   "pipeline_status": "success",
   "is_stale": false,
@@ -11,16 +11,54 @@
     "companies_monitored": 50,
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
-    "new_signals_today": 0,
-    "last_successful_update_utc": "2026-12-22T03:59:34Z"
+    "new_signals_today": 2,
+    "last_successful_update_utc": "2026-12-22T18:00:04Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [],
-    "increased_scores": [],
+    "new_filings": [
+      {
+        "ticker": "AIR",
+        "company_name": "AAR CORP",
+        "form": "8-K",
+        "filing_date": "2026-12-22",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      }
+    ],
+    "increased_scores": [
+      {
+        "ticker": "AIR",
+        "company_name": "AAR CORP",
+        "previous_score": 4,
+        "current_score": 19,
+        "delta": 15
+      }
+    ],
     "reduced_scores": [],
-    "newly_detected_signals": [],
-    "removed_or_expired_signals": []
+    "newly_detected_signals": [
+      {
+        "ticker": "AIR",
+        "signal_label": "Securities Purchase / PIPE / Direct Offering",
+        "status": "unclear",
+        "filing_date": "2026-12-22",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      },
+      {
+        "ticker": "AIR",
+        "signal_label": "Convertible Notes / Preferred Stock",
+        "status": "unclear",
+        "filing_date": "2026-12-22",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      }
+    ],
+    "removed_or_expired_signals": [
+      {
+        "ticker": "AIR",
+        "signal_label": "Securities Purchase / PIPE / Direct Offering",
+        "filing_date": "2026-11-17",
+        "reason": "No longer active in current scored set (expired or superseded)"
+      }
+    ]
   },
   "companies": [
     {
@@ -29,10 +67,10 @@
       "company_name": "Opendoor Technologies Inc.",
       "sector": "Real Estate Tech",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 1.15,
-      "market_cap_usd": 1069774756.85,
+      "current_share_price": 1.08,
+      "market_cap_usd": 1004658032.52,
       "offering_amount_usd": 874000000.0,
-      "offering_pct_of_market_cap": 81.7,
+      "offering_pct_of_market_cap": 86.99,
       "dilution_risk_score": 55,
       "risk_category": "Elevated",
       "cash_runway_months": 11.097560975609756,
@@ -225,15 +263,140 @@
       "rank": 1
     },
     {
+      "ticker": "AIR",
+      "cik": "0000001750",
+      "company_name": "AAR CORP",
+      "sector": "SEC Expanded",
+      "cohort": "sec_expanded_500",
+      "current_share_price": 111.32,
+      "market_cap_usd": 4474419568.52,
+      "offering_amount_usd": 2331900000.0,
+      "offering_pct_of_market_cap": 52.12,
+      "dilution_risk_score": 19,
+      "risk_category": "Low",
+      "cash_runway_months": null,
+      "share_growth_yoy_pct": 1.5710477587116793,
+      "financing_pressure_level": "Elevated",
+      "latest_sec_filing": {
+        "ticker": "AIR",
+        "cik": "0000001750",
+        "accession_number": "0001104659-26-139912",
+        "filing_date": "2026-12-22",
+        "form": "8-K",
+        "primary_document": "tm2632182d2_8k.htm",
+        "primary_doc_description": "FORM 8-K",
+        "items": "1.01,2.01,3.02,5.03,7.01,9.01",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      },
+      "source_filing_date": "2026-12-22",
+      "evidence_links": [
+        "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      ],
+      "signals": [
+        {
+          "signal_id": "AIR:0001104659-26-139912:securities_purchase_agreement",
+          "signal_type": "securities_purchase_agreement",
+          "signal_label": "Securities Purchase / PIPE / Direct Offering",
+          "status": "unclear",
+          "is_actionable_signal": true,
+          "confidence": 0.55,
+          "form": "8-K",
+          "filing_date": "2026-12-22",
+          "accession_number": "0001104659-26-139912",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm",
+          "matched_terms": [
+            "private placement"
+          ],
+          "context_excerpt": "...2034 (collectively, the &#8220;Notes Issuance&#8221;), borrowings under its amended revolving credit facility and the net proceeds of its October&#160;1, 2026 private placement of Common Stock (as defined below) (the &#8220;Private Placement&#8221;). Additionally, in connection with the Closing, the net proceeds from the Notes Issuanc...",
+          "rationale": "Financing keyword detected; context is ambiguous and requires manual filing review."
+        },
+        {
+          "signal_id": "AIR:0001104659-26-139912:convertible_securities",
+          "signal_type": "convertible_securities",
+          "signal_label": "Convertible Notes / Preferred Stock",
+          "status": "unclear",
+          "is_actionable_signal": true,
+          "confidence": 0.55,
+          "form": "8-K",
+          "filing_date": "2026-12-22",
+          "accession_number": "0001104659-26-139912",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm",
+          "matched_terms": [
+            "Convertible Preferred Stock"
+          ],
+          "context_excerpt": "...er the Closing in accordance with the Share Purchase Agreement, and (ii)&#160;5,783.894 shares of the Company&#8217;s newly designated non-voting Series&#160;A Convertible Preferred Stock, par value $1.00 per share (the &#8220;Series&#160;A Preferred Stock&#8221;), with an agreed value of $780,825,690. At the Closing, $22,500,000 was deposited w...",
+          "rationale": "Financing keyword detected; context is ambiguous and requires manual filing review."
+        }
+      ],
+      "financials": {
+        "cash_available": 104500000.0,
+        "quarterly_operating_cash_flow": 55800000.0,
+        "monthly_cash_burn": null,
+        "cash_runway_months": null,
+        "shares_current": 40194211.0,
+        "shares_prior": 39572508.0,
+        "share_growth_yoy_pct": 1.57,
+        "financing_pressure_level": "Elevated",
+        "limitations": [
+          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+          "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable."
+        ],
+        "metrics_as_of_date": "2026-08-31"
+      },
+      "scoring": {
+        "score": 19,
+        "risk_category": "Low",
+        "scoring_version": "1.0.0",
+        "contributions": [
+          {
+            "factor_key": "securities_purchase_agreement",
+            "label": "Securities Purchase / PIPE / Direct Offering [unclear]",
+            "raw_points": 15.0,
+            "recency_weight": 1.0,
+            "weighted_points": 9.75,
+            "filing_date": "2026-12-22",
+            "age_days": 0,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm",
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=15 pts, age=0d (weight 100%), confidence=0.55 -> +9.8 pts."
+          },
+          {
+            "factor_key": "convertible_securities",
+            "label": "Convertible Notes / Preferred Stock [unclear]",
+            "raw_points": 14.0,
+            "recency_weight": 1.0,
+            "weighted_points": 9.1,
+            "filing_date": "2026-12-22",
+            "age_days": 0,
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm",
+            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=14 pts, age=0d (weight 100%), confidence=0.55 -> +9.1 pts."
+          }
+        ],
+        "suppressed_or_capped_notes": [],
+        "summary_explanation": "Score 19/100 (Low) driven primarily by: Securities Purchase / PIPE / Direct Offering [unclear] (+9.8), Convertible Notes / Preferred Stock [unclear] (+9.1)."
+      },
+      "data_freshness": "sec_edgar_live",
+      "missing_data_warnings": [
+        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
+        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
+        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
+        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
+        "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable."
+      ],
+      "rank": 2
+    },
+    {
       "ticker": "BEAM",
       "cik": "0001745999",
       "company_name": "Beam Therapeutics Inc.",
       "sector": "Healthcare / Base Editing",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 26.89,
-      "market_cap_usd": 2782997867.16,
+      "current_share_price": 26.3,
+      "market_cap_usd": 2721935437.2,
       "offering_amount_usd": 30000000.0,
-      "offering_pct_of_market_cap": 1.08,
+      "offering_pct_of_market_cap": 1.1,
       "dilution_risk_score": 16,
       "risk_category": "Low",
       "cash_runway_months": 4.978492448234809,
@@ -328,7 +491,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "ticker": "LCID",
@@ -336,8 +499,8 @@
       "company_name": "Lucid Group Inc.",
       "sector": "Consumer Cyclical / EV",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 3.12,
-      "market_cap_usd": 1236308829.6,
+      "current_share_price": 3.03,
+      "market_cap_usd": 1200646074.9,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 11,
@@ -416,7 +579,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "ticker": "ACHR",
@@ -424,8 +587,8 @@
       "company_name": "Archer Aviation Inc.",
       "sector": "Industrials / eVTOL",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 2.99,
-      "market_cap_usd": 2339845773.85,
+      "current_share_price": 2.895,
+      "market_cap_usd": 2265502847.93,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 10,
@@ -522,7 +685,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "ticker": "JOBY",
@@ -530,8 +693,8 @@
       "company_name": "Joby Aviation Inc.",
       "sector": "Industrials / eVTOL",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 3.82,
-      "market_cap_usd": 3883573429.38,
+      "current_share_price": 3.615,
+      "market_cap_usd": 3675161766.29,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 8,
@@ -610,7 +773,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "ticker": "AVD",
@@ -618,8 +781,8 @@
       "company_name": "AMERICAN VANGUARD CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 0.73,
-      "market_cap_usd": 21573747.67,
+      "current_share_price": 0.701,
+      "market_cap_usd": 20716708.38,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 6,
@@ -687,7 +850,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "ticker": "CRSP",
@@ -695,8 +858,8 @@
       "company_name": "CRISPR Therapeutics AG",
       "sector": "Healthcare / Gene Editing",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 40.99,
-      "market_cap_usd": 3976063324.87,
+      "current_share_price": 39.45,
+      "market_cap_usd": 3826682072.85,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 6,
@@ -764,7 +927,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "ticker": "PLUG",
@@ -772,8 +935,8 @@
       "company_name": "Plug Power Inc.",
       "sector": "Industrials / Clean Energy",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 1.12,
-      "market_cap_usd": 1566736441.76,
+      "current_share_price": 1.115,
+      "market_cap_usd": 1559742082.64,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 6,
@@ -841,7 +1004,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "ticker": "CECO",
@@ -849,8 +1012,8 @@
       "company_name": "CECO ENVIRONMENTAL CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 67.0,
-      "market_cap_usd": 3928023874.0,
+      "current_share_price": 65.165,
+      "market_cap_usd": 3820442921.63,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 5,
@@ -918,7 +1081,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "ticker": "RIVN",
@@ -926,8 +1089,8 @@
       "company_name": "Rivian Automotive Inc.",
       "sector": "Consumer Cyclical / EV",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 13.86,
-      "market_cap_usd": 20235600000.0,
+      "current_share_price": 13.355,
+      "market_cap_usd": 19498300000.0,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 5,
@@ -995,7 +1158,7 @@
         "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions."
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "ticker": "SWKS",
@@ -1003,8 +1166,8 @@
       "company_name": "SKYWORKS SOLUTIONS, INC.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 79.3,
-      "market_cap_usd": 18623971366.0,
+      "current_share_price": 78.82,
+      "market_cap_usd": 18511241148.4,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 5,
@@ -1074,103 +1237,6 @@
         "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
         "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable."
       ],
-      "rank": 11
-    },
-    {
-      "ticker": "AIR",
-      "cik": "0000001750",
-      "company_name": "AAR CORP",
-      "sector": "SEC Expanded",
-      "cohort": "sec_expanded_500",
-      "current_share_price": 111.9,
-      "market_cap_usd": 4497732210.9,
-      "offering_amount_usd": 960000000.0,
-      "offering_pct_of_market_cap": 21.34,
-      "dilution_risk_score": 4,
-      "risk_category": "Low",
-      "cash_runway_months": null,
-      "share_growth_yoy_pct": 1.5710477587116793,
-      "financing_pressure_level": "Moderate",
-      "latest_sec_filing": {
-        "ticker": "AIR",
-        "cik": "0000001750",
-        "accession_number": "0001104659-26-129066",
-        "filing_date": "2026-11-17",
-        "form": "8-K",
-        "primary_document": "tm2629863d1_8k.htm",
-        "primary_doc_description": "FORM 8-K",
-        "items": "1.01,2.03,9.01",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926129066/tm2629863d1_8k.htm"
-      },
-      "source_filing_date": "2026-11-17",
-      "evidence_links": [
-        "https://www.sec.gov/Archives/edgar/data/1750/000110465926129066/tm2629863d1_8k.htm"
-      ],
-      "signals": [
-        {
-          "signal_id": "AIR:0001104659-26-129066:securities_purchase_agreement",
-          "signal_type": "securities_purchase_agreement",
-          "signal_label": "Securities Purchase / PIPE / Direct Offering",
-          "status": "unclear",
-          "is_actionable_signal": true,
-          "confidence": 0.55,
-          "form": "8-K",
-          "filing_date": "2026-11-17",
-          "accession_number": "0001104659-26-129066",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926129066/tm2629863d1_8k.htm",
-          "matched_terms": [
-            "private placement"
-          ],
-          "context_excerpt": "...he &#8220; Trustee &#8221;). &#160; The Company intends to use the net proceeds from the Offering, together with the net proceeds from its previously announced private placement of an aggregate of 2,215,791 shares of the Company&#8217;s common stock, par value $1.00 per share, and borrowings under its amended revolving credit facility,...",
-          "rationale": "Financing keyword detected; context is ambiguous and requires manual filing review."
-        }
-      ],
-      "financials": {
-        "cash_available": 104500000.0,
-        "quarterly_operating_cash_flow": 55800000.0,
-        "monthly_cash_burn": null,
-        "cash_runway_months": null,
-        "shares_current": 40194211.0,
-        "shares_prior": 39572508.0,
-        "share_growth_yoy_pct": 1.57,
-        "financing_pressure_level": "Moderate",
-        "limitations": [
-          "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
-          "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
-          "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-          "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-          "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable."
-        ],
-        "metrics_as_of_date": "2026-08-31"
-      },
-      "scoring": {
-        "score": 4,
-        "risk_category": "Low",
-        "scoring_version": "1.0.0",
-        "contributions": [
-          {
-            "factor_key": "securities_purchase_agreement",
-            "label": "Securities Purchase / PIPE / Direct Offering [unclear]",
-            "raw_points": 15.0,
-            "recency_weight": 0.4,
-            "weighted_points": 3.9,
-            "filing_date": "2026-11-17",
-            "age_days": 35,
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926129066/tm2629863d1_8k.htm",
-            "explanation": "Financing keyword detected; context is ambiguous and requires manual filing review. Base=15 pts, age=35d (weight 40%), confidence=0.55 -> +3.9 pts."
-          }
-        ],
-        "suppressed_or_capped_notes": [],
-        "summary_explanation": "Score 4/100 (Low) driven primarily by: Securities Purchase / PIPE / Direct Offering [unclear] (+3.9)."
-      },
-      "data_freshness": "sec_edgar_live",
-      "missing_data_warnings": [
-        "Cash runway uses quarterly operating cash flow / 3 as an initial proxy; seasonal cash flows may distort burn.",
-        "Restricted cash, debt maturities, asset sales, and new credit facilities are not fully modeled in base XBRL ratios.",
-        "Missing or issuer-specific XBRL tags may leave metrics unavailable rather than estimated.",
-        "Share count YoY changes do not automatically separate stock splits, reverse splits, buybacks, M&A, or warrant/note conversions.",
-        "Latest operating cash flow is non-negative (zero or cash inflow); cash burn runway is not applicable."
-      ],
       "rank": 12
     },
     {
@@ -1179,8 +1245,8 @@
       "company_name": "ACME UNITED CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 64.51,
-      "market_cap_usd": 255959229.95,
+      "current_share_price": 63.66,
+      "market_cap_usd": 252586646.7,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 3,
@@ -1256,8 +1322,8 @@
       "company_name": "American Airlines Group Inc.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 12.15,
-      "market_cap_usd": 8042934904.65,
+      "current_share_price": 11.88,
+      "market_cap_usd": 7864203017.88,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1323,8 +1389,8 @@
       "company_name": "ABBOTT LABORATORIES",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 105.55,
-      "market_cap_usd": 182806435985.55,
+      "current_share_price": 106.715,
+      "market_cap_usd": 184824147950.71,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1390,8 +1456,8 @@
       "company_name": "ANALOG DEVICES INC",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 368.22,
-      "market_cap_usd": 177731108794.86,
+      "current_share_price": 354.71,
+      "market_cap_usd": 171210150455.23,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1457,7 +1523,7 @@
       "company_name": "ADAMS DIVERSIFIED EQUITY FUND, INC.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 23.52,
+      "current_share_price": 23.53,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -1528,8 +1594,8 @@
       "company_name": "AGNICO EAGLE MINES LTD",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 168.13,
-      "market_cap_usd": 28919468481.09,
+      "current_share_price": 166.565,
+      "market_cap_usd": 28650278163.04,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1662,8 +1728,8 @@
       "company_name": "AMERICAN ELECTRIC POWER CO INC",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 124.05,
-      "market_cap_usd": 67496219667.75,
+      "current_share_price": 124.61,
+      "market_cap_usd": 67800918442.55,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1729,8 +1795,8 @@
       "company_name": "AFLAC INC",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 113.91,
-      "market_cap_usd": 56340690204.6,
+      "current_share_price": 114.94,
+      "market_cap_usd": 56850135476.4,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1796,8 +1862,8 @@
       "company_name": "AMERICAN INTERNATIONAL GROUP, INC.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 75.28,
-      "market_cap_usd": 39028078735.84,
+      "current_share_price": 75.745,
+      "market_cap_usd": 39269152814.11,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -1938,7 +2004,7 @@
       "company_name": "AKZO NOBEL NV",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 23.67,
+      "current_share_price": 23.72,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -2013,8 +2079,8 @@
       "company_name": "ALICO, INC.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 35.06,
-      "market_cap_usd": 260197018.68,
+      "current_share_price": 34.96,
+      "market_cap_usd": 259454870.88,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2078,8 +2144,8 @@
       "company_name": "ALEXANDERS INC",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 240.61,
-      "market_cap_usd": 1228865046.9,
+      "current_share_price": 241.47,
+      "market_cap_usd": 1233257316.3,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2145,8 +2211,8 @@
       "company_name": "APPLIED MATERIALS INC /DE",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 317.75,
-      "market_cap_usd": 250109785685.25,
+      "current_share_price": 294.73,
+      "market_cap_usd": 231990109000.83,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2212,8 +2278,8 @@
       "company_name": "ADVANCED MICRO DEVICES INC",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 504.94,
-      "market_cap_usd": 828145656519.94,
+      "current_share_price": 467.5,
+      "market_cap_usd": 766740789842.5,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2279,8 +2345,8 @@
       "company_name": "AMPCO PITTSBURGH CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 7.07,
-      "market_cap_usd": 146057030.21,
+      "current_share_price": 6.9,
+      "market_cap_usd": 142545050.7,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2346,8 +2412,8 @@
       "company_name": "Air Products & Chemicals, Inc.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 291.09,
-      "market_cap_usd": 64823824425.81,
+      "current_share_price": 293.575,
+      "market_cap_usd": 65377217547.17,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2413,8 +2479,8 @@
       "company_name": "APOGEE ENTERPRISES, INC.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 42.92,
-      "market_cap_usd": 896839109.08,
+      "current_share_price": 42.55,
+      "market_cap_usd": 889107737.45,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2480,8 +2546,8 @@
       "company_name": "AMERICAN EXPRESS CO",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 299.53,
-      "market_cap_usd": 200850445951.54,
+      "current_share_price": 298.39,
+      "market_cap_usd": 200086016651.02,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2547,8 +2613,8 @@
       "company_name": "AMREP CORP.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 18.41,
-      "market_cap_usd": 97044798.69,
+      "current_share_price": 19.008,
+      "market_cap_usd": 100197041.47,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2612,8 +2678,8 @@
       "company_name": "BK Technologies Corp",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 60.32,
-      "market_cap_usd": 227530417.92,
+      "current_share_price": 60.27,
+      "market_cap_usd": 227341815.12,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2679,7 +2745,7 @@
       "company_name": "Carvana Co.",
       "sector": "Consumer Cyclical / Auto Retail",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 81.05,
+      "current_share_price": 80.795,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -2748,8 +2814,8 @@
       "company_name": "ENERPAC TOOL GROUP CORP",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 34.21,
-      "market_cap_usd": 1755167483.85,
+      "current_share_price": 33.605,
+      "market_cap_usd": 1724127544.42,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2815,8 +2881,8 @@
       "company_name": "Howmet Aerospace Inc.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 246.51,
-      "market_cap_usd": 98027287389.9,
+      "current_share_price": 243.75,
+      "market_cap_usd": 96929744437.5,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -2882,7 +2948,7 @@
       "company_name": "IonQ Inc.",
       "sector": "Technology / Quantum",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 36.23,
+      "current_share_price": 32.8399,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -2941,8 +3007,8 @@
       "company_name": "Cheniere Energy, Inc.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 315.28,
-      "market_cap_usd": 64381410005.92,
+      "current_share_price": 314.04,
+      "market_cap_usd": 64128197152.56,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3008,8 +3074,8 @@
       "company_name": "Matson, Inc.",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 195.77,
-      "market_cap_usd": 5801893360.98,
+      "current_share_price": 196.82,
+      "market_cap_usd": 5833011448.68,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3075,8 +3141,8 @@
       "company_name": "Novavax Inc.",
       "sector": "Healthcare / Biotech",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 7.56,
-      "market_cap_usd": 1247468108.04,
+      "current_share_price": 7.465,
+      "market_cap_usd": 1231792252.18,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3140,7 +3206,7 @@
       "company_name": "NuScale Power Corp.",
       "sector": "Utilities / Nuclear SMR",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 3.01,
+      "current_share_price": 2.76,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -3211,7 +3277,7 @@
       "company_name": "SoundHound AI Inc.",
       "sector": "Technology / AI",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 2.83,
+      "current_share_price": 2.595,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -3270,7 +3336,7 @@
       "company_name": "Virgin Galactic Holdings Inc.",
       "sector": "Industrials / Aerospace",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 1.2,
+      "current_share_price": 1.1099,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -3329,8 +3395,8 @@
       "company_name": "U-Haul Holding Co /NV/",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 51.45,
-      "market_cap_usd": 1008820692.6,
+      "current_share_price": 51.09,
+      "market_cap_usd": 1001761888.92,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3396,8 +3462,8 @@
       "company_name": "U-Haul Holding Co /NV/",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 45.78,
-      "market_cap_usd": 897644534.64,
+      "current_share_price": 45.5,
+      "market_cap_usd": 892154354.0,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3463,8 +3529,8 @@
       "company_name": "Unum Group",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 74.77,
-      "market_cap_usd": 11588006383.1,
+      "current_share_price": 75.14,
+      "market_cap_usd": 11645349734.2,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3530,8 +3596,8 @@
       "company_name": "Unum Group",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 18.55,
-      "market_cap_usd": 2874916656.5,
+      "current_share_price": 18.565,
+      "market_cap_usd": 2877241386.95,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
       "dilution_risk_score": 0,
@@ -3597,7 +3663,7 @@
       "company_name": "Upstart Holdings Inc.",
       "sector": "Financials / Lending Tech",
       "cohort": "curated_dilution_watch",
-      "current_share_price": 18.49,
+      "current_share_price": 18.03,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
@@ -3656,7 +3722,7 @@
       "company_name": "Invesco Bond Fund",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 14.15,
+      "current_share_price": 14.215,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
