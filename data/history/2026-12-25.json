@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2026-12-25T03:14:30Z",
+  "generated_at_utc": "2026-12-25T17:49:31Z",
   "data_as_of_date": "2026-12-25",
   "pipeline_status": "success",
   "is_stale": false,
@@ -12,7 +12,7 @@
     "high_risk_companies": 0,
     "elevated_risk_companies": 1,
     "new_signals_today": 0,
-    "last_successful_update_utc": "2026-12-25T03:14:30Z"
+    "last_successful_update_utc": "2026-12-25T17:49:31Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
@@ -1966,7 +1966,7 @@
       "company_name": "AKZO NOBEL NV",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 24.06,
+      "current_share_price": 23.92,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
