@@ -2,7 +2,7 @@
   "platform": "DILUTION DANGER INDEX (DDI)",
   "website": "https://www.smartchoicelinks.com/dilution-danger-index/",
   "scoring_version": "1.0.0",
-  "generated_at_utc": "2027-01-01T03:52:58Z",
+  "generated_at_utc": "2027-01-01T18:53:47Z",
   "data_as_of_date": "2027-01-01",
   "pipeline_status": "success",
   "is_stale": false,
@@ -12,33 +12,11 @@
     "high_risk_companies": 0,
     "elevated_risk_companies": 0,
     "new_signals_today": 0,
-    "last_successful_update_utc": "2027-01-01T03:52:58Z"
+    "last_successful_update_utc": "2027-01-01T18:53:47Z"
   },
   "what_changed_today": {
     "has_previous_snapshot": true,
-    "new_filings": [
-      {
-        "ticker": "AAL",
-        "company_name": "American Airlines Group Inc.",
-        "form": "8-K",
-        "filing_date": "2026-12-31",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/6201/000119312526516361/d60190d8k.htm"
-      },
-      {
-        "ticker": "ADM",
-        "company_name": "Archer-Daniels-Midland Co",
-        "form": "10-Q",
-        "filing_date": "2026-11-03",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000057/adm-20260930.htm"
-      },
-      {
-        "ticker": "EAI",
-        "company_name": "ENTERGY ARKANSAS, LLC",
-        "form": "10-Q",
-        "filing_date": "2026-11-02",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/7323/000006598426000325/etr-20260930.htm"
-      }
-    ],
+    "new_filings": [],
     "increased_scores": [],
     "reduced_scores": [],
     "newly_detected_signals": [],
@@ -1913,7 +1891,7 @@
       "company_name": "AKZO NOBEL NV",
       "sector": "SEC Expanded",
       "cohort": "sec_expanded_500",
-      "current_share_price": 23.39,
+      "current_share_price": 23.41,
       "market_cap_usd": null,
       "offering_amount_usd": null,
       "offering_pct_of_market_cap": null,
